@@ -1,0 +1,4051 @@
+{
+  "users": [
+    {
+      "id": "usr-admin",
+      "email": "likhithanm2004@gmail.com",
+      "password": "7849",
+      "name": "Likhitha N M",
+      "role": "Admin",
+      "phone": "+1 555-0101",
+      "department": "Administration"
+    },
+    {
+      "id": "usr-doctor-1",
+      "email": "doctor@medisync.com",
+      "password": "doctor123",
+      "name": "Dr. Sarah Jenkins",
+      "role": "Doctor",
+      "phone": "+1 555-0122",
+      "department": "Cardiology",
+      "specialization": "Interventional Cardiology",
+      "consultationFee": 150
+    },
+    {
+      "id": "usr-doctor-2",
+      "email": "pediatrician@medisync.com",
+      "password": "doctor123",
+      "name": "Dr. Alex Mercer",
+      "role": "Doctor",
+      "phone": "+1 555-0133",
+      "department": "Pediatrics",
+      "specialization": "Pediatric Allergy",
+      "consultationFee": 120
+    },
+    {
+      "id": "usr-doctor-3",
+      "email": "neurologist@medisync.com",
+      "password": "doctor123",
+      "name": "Dr. Marcus Vance",
+      "role": "Doctor",
+      "phone": "+1 555-0177",
+      "department": "Neurology",
+      "specialization": "Neuro-Oncology & Brain Surgery",
+      "consultationFee": 180
+    },
+    {
+      "id": "usr-doctor-4",
+      "email": "orthopedics@medisync.com",
+      "password": "doctor123",
+      "name": "Dr. Elena Rostova",
+      "role": "Doctor",
+      "phone": "+1 555-0188",
+      "department": "Orthopedics",
+      "specialization": "Joint Reconstruction & Trauma",
+      "consultationFee": 160
+    },
+    {
+      "id": "usr-doctor-5",
+      "email": "dermatology@medisync.com",
+      "password": "doctor123",
+      "name": "Dr. Rajesh Kumar",
+      "role": "Doctor",
+      "phone": "+1 555-0191",
+      "department": "Dermatology",
+      "specialization": "Clinical & Cosmetic Dermatology",
+      "consultationFee": 130
+    },
+    {
+      "id": "usr-doctor-6",
+      "email": "obgyn@medisync.com",
+      "password": "doctor123",
+      "name": "Dr. Sophia Chen",
+      "role": "Doctor",
+      "phone": "+1 555-0192",
+      "department": "Gynecology & Obstetrics",
+      "specialization": "Reproductive Endocrinology",
+      "consultationFee": 155
+    },
+    {
+      "id": "usr-doctor-7",
+      "email": "oncology@medisync.com",
+      "password": "doctor123",
+      "name": "Dr. David Miller",
+      "role": "Doctor",
+      "phone": "+1 555-0193",
+      "department": "Oncology",
+      "specialization": "Radiation Oncology & Immunotherapy",
+      "consultationFee": 200
+    },
+    {
+      "id": "usr-doctor-8",
+      "email": "psychiatry@medisync.com",
+      "password": "doctor123",
+      "name": "Dr. Priya Sharma",
+      "role": "Doctor",
+      "phone": "+1 555-0194",
+      "department": "Psychiatry",
+      "specialization": "Behavioral Health & Neuropsychiatry",
+      "consultationFee": 140
+    },
+    {
+      "id": "usr-doctor-9",
+      "email": "surgery@medisync.com",
+      "password": "doctor123",
+      "name": "Dr. Robert Taylor",
+      "role": "Doctor",
+      "phone": "+1 555-0195",
+      "department": "General Surgery",
+      "specialization": "Minimally Invasive Surgery",
+      "consultationFee": 175
+    },
+    {
+      "id": "usr-doctor-10",
+      "email": "ophthalmology@medisync.com",
+      "password": "doctor123",
+      "name": "Dr. Emily White",
+      "role": "Doctor",
+      "phone": "+1 555-0196",
+      "department": "Ophthalmology",
+      "specialization": "Cataract & Refractive Eye Surgery",
+      "consultationFee": 145
+    },
+    {
+      "id": "usr-patient",
+      "email": "patient@medisync.com",
+      "password": "patient123",
+      "name": "John Doe",
+      "role": "Patient",
+      "phone": "+1 555-0199",
+      "patientId": "pat-1001"
+    },
+    {
+      "id": "usr-receptionist",
+      "email": "receptionist@medisync.com",
+      "password": "receptionist123",
+      "name": "Clara Oswald",
+      "role": "Receptionist",
+      "phone": "+1 555-0144",
+      "department": "Front Desk"
+    },
+    {
+      "id": "usr-pharmacist",
+      "email": "pharmacist@medisync.com",
+      "password": "pharmacist123",
+      "name": "Marcus Brody",
+      "role": "Pharmacist",
+      "phone": "+1 555-0155",
+      "department": "Pharmacy"
+    },
+    {
+      "id": "usr-lab",
+      "email": "lab@medisync.com",
+      "password": "lab123",
+      "name": "Dr. Stephen Higgins",
+      "role": "Lab Staff",
+      "phone": "+1 555-0166",
+      "department": "Laboratory"
+    }
+  ],
+  "patients": [
+    {
+      "id": "pat-1001",
+      "name": "John Doe",
+      "email": "patient@medisync.com",
+      "phone": "+1 555-0199",
+      "dob": "1990-05-15",
+      "gender": "Male",
+      "bloodGroup": "O+",
+      "address": "123 Health Ave, Boston MA 02111",
+      "qrCodeData": "MEDISYNC-PAT-1001",
+      "medicalHistory": [
+        "Hypertension (Diagnosed 2023)",
+        "Mild Asthma (Diagnosed 2021)",
+        "Seasonal Allergies"
+      ],
+      "reminders": [
+        {
+          "id": "rem-pat-1001-1",
+          "medicineName": "Prescribed Medication",
+          "dosage": "1 Dose",
+          "time": "09:00 AM",
+          "frequency": "Daily",
+          "isActive": true
+        }
+      ]
+    },
+    {
+      "id": "pat-1002",
+      "name": "Alice Johnson",
+      "email": "alice.j@example.com",
+      "phone": "+1 555-0212",
+      "dob": "1985-11-23",
+      "gender": "Female",
+      "bloodGroup": "A-",
+      "address": "456 Elm St, Quincy MA 02169",
+      "qrCodeData": "MEDISYNC-PAT-1002",
+      "medicalHistory": [
+        "Type 2 Diabetes (Diagnosed 2022)"
+      ],
+      "reminders": [
+        {
+          "id": "rem-pat-1002-1",
+          "medicineName": "Prescribed Medication",
+          "dosage": "1 Dose",
+          "time": "09:00 AM",
+          "frequency": "Daily",
+          "isActive": true
+        }
+      ]
+    },
+    {
+      "id": "pat-1003",
+      "name": "Marcus Thorne",
+      "email": "m.thorne@example.com",
+      "phone": "+1 555-0301",
+      "dob": "1968-04-12",
+      "gender": "Male",
+      "bloodGroup": "B+",
+      "address": "789 Beacon St, Boston MA 02215",
+      "qrCodeData": "MEDISYNC-PAT-1003",
+      "medicalHistory": [
+        "Essential Hypertension (2020)",
+        "Atrial Fibrillation (2024)"
+      ],
+      "reminders": [
+        {
+          "id": "rem-pat-1003-1",
+          "medicineName": "Prescribed Medication",
+          "dosage": "1 Dose",
+          "time": "09:00 AM",
+          "frequency": "Daily",
+          "isActive": true
+        }
+      ]
+    },
+    {
+      "id": "pat-1004",
+      "name": "Eleanor Vance",
+      "email": "evance@example.com",
+      "phone": "+1 555-0302",
+      "dob": "1962-09-28",
+      "gender": "Female",
+      "bloodGroup": "O-",
+      "address": "321 Commonwealth Ave, Boston MA 02116",
+      "qrCodeData": "MEDISYNC-PAT-1004",
+      "medicalHistory": [
+        "Coronary Artery Disease (2021)",
+        "Hyperlipidemia"
+      ],
+      "reminders": [
+        {
+          "id": "rem-pat-1004-1",
+          "medicineName": "Prescribed Medication",
+          "dosage": "1 Dose",
+          "time": "09:00 AM",
+          "frequency": "Daily",
+          "isActive": true
+        }
+      ]
+    },
+    {
+      "id": "pat-1005",
+      "name": "Samuel Wright",
+      "email": "swright@example.com",
+      "phone": "+1 555-0303",
+      "dob": "1974-01-15",
+      "gender": "Male",
+      "bloodGroup": "AB+",
+      "address": "654 Tremont St, Boston MA 02118",
+      "qrCodeData": "MEDISYNC-PAT-1005",
+      "medicalHistory": [
+        "Congestive Heart Failure Stage II (2023)"
+      ],
+      "reminders": [
+        {
+          "id": "rem-pat-1005-1",
+          "medicineName": "Prescribed Medication",
+          "dosage": "1 Dose",
+          "time": "09:00 AM",
+          "frequency": "Daily",
+          "isActive": true
+        }
+      ]
+    },
+    {
+      "id": "pat-1006",
+      "name": "Beatrice Gable",
+      "email": "bgable@example.com",
+      "phone": "+1 555-0304",
+      "dob": "1965-07-04",
+      "gender": "Female",
+      "bloodGroup": "A+",
+      "address": "987 Boylston St, Boston MA 02116",
+      "qrCodeData": "MEDISYNC-PAT-1006",
+      "medicalHistory": [
+        "Angina Pectoris (2022)",
+        "Post-Angioplasty Stent"
+      ],
+      "reminders": [
+        {
+          "id": "rem-pat-1006-1",
+          "medicineName": "Prescribed Medication",
+          "dosage": "1 Dose",
+          "time": "09:00 AM",
+          "frequency": "Daily",
+          "isActive": true
+        }
+      ]
+    },
+    {
+      "id": "pat-1007",
+      "name": "Liam Hemsworth Jr",
+      "email": "liam.jr@example.com",
+      "phone": "+1 555-0307",
+      "dob": "2016-03-10",
+      "gender": "Male",
+      "bloodGroup": "O+",
+      "address": "14 Cambridge St, Cambridge MA 02139",
+      "qrCodeData": "MEDISYNC-PAT-1007",
+      "medicalHistory": [
+        "Pediatric Asthma (2020)",
+        "Peanut Allergy"
+      ],
+      "reminders": [
+        {
+          "id": "rem-pat-1007-1",
+          "medicineName": "Prescribed Medication",
+          "dosage": "1 Dose",
+          "time": "09:00 AM",
+          "frequency": "Daily",
+          "isActive": true
+        }
+      ]
+    },
+    {
+      "id": "pat-1008",
+      "name": "Sophia Martinez",
+      "email": "smartinez@example.com",
+      "phone": "+1 555-0308",
+      "dob": "2019-08-22",
+      "gender": "Female",
+      "bloodGroup": "A+",
+      "address": "88 Harvard Ave, Allston MA 02134",
+      "qrCodeData": "MEDISYNC-PAT-1008",
+      "medicalHistory": [
+        "Atopic Dermatitis (2021)",
+        "Seasonal Allergic Rhinitis"
+      ],
+      "reminders": [
+        {
+          "id": "rem-pat-1008-1",
+          "medicineName": "Prescribed Medication",
+          "dosage": "1 Dose",
+          "time": "09:00 AM",
+          "frequency": "Daily",
+          "isActive": true
+        }
+      ]
+    },
+    {
+      "id": "pat-1009",
+      "name": "Ethan Hawkins",
+      "email": "ethan.h@example.com",
+      "phone": "+1 555-0309",
+      "dob": "2014-11-05",
+      "gender": "Male",
+      "bloodGroup": "B-",
+      "address": "55 Broadway, Somerville MA 02145",
+      "qrCodeData": "MEDISYNC-PAT-1009",
+      "medicalHistory": [
+        "Type 1 Diabetes Mellitus (2020)",
+        "Celiac Disease"
+      ],
+      "reminders": [
+        {
+          "id": "rem-pat-1009-1",
+          "medicineName": "Prescribed Medication",
+          "dosage": "1 Dose",
+          "time": "09:00 AM",
+          "frequency": "Daily",
+          "isActive": true
+        }
+      ]
+    },
+    {
+      "id": "pat-1010",
+      "name": "Chloe Bennett",
+      "email": "chloe.b@example.com",
+      "phone": "+1 555-0310",
+      "dob": "2021-02-18",
+      "gender": "Female",
+      "bloodGroup": "O-",
+      "address": "102 Main St, Brookline MA 02445",
+      "qrCodeData": "MEDISYNC-PAT-1010",
+      "medicalHistory": [
+        "Recurrent Otitis Media (2023)"
+      ],
+      "reminders": [
+        {
+          "id": "rem-pat-1010-1",
+          "medicineName": "Prescribed Medication",
+          "dosage": "1 Dose",
+          "time": "09:00 AM",
+          "frequency": "Daily",
+          "isActive": true
+        }
+      ]
+    },
+    {
+      "id": "pat-1011",
+      "name": "Noah Patel",
+      "email": "noah.p@example.com",
+      "phone": "+1 555-0311",
+      "dob": "2018-06-30",
+      "gender": "Male",
+      "bloodGroup": "AB-",
+      "address": "42 Mass Ave, Cambridge MA 02138",
+      "qrCodeData": "MEDISYNC-PAT-1011",
+      "medicalHistory": [
+        "Pediatric Growth Assessment",
+        "Mild Lactose Intolerance"
+      ],
+      "reminders": [
+        {
+          "id": "rem-pat-1011-1",
+          "medicineName": "Prescribed Medication",
+          "dosage": "1 Dose",
+          "time": "09:00 AM",
+          "frequency": "Daily",
+          "isActive": true
+        }
+      ]
+    },
+    {
+      "id": "pat-1012",
+      "name": "Olivia Ruiz",
+      "email": "olivia.r@example.com",
+      "phone": "+1 555-0312",
+      "dob": "2012-12-14",
+      "gender": "Female",
+      "bloodGroup": "A-",
+      "address": "77 Centre St, Newton MA 02458",
+      "qrCodeData": "MEDISYNC-PAT-1012",
+      "medicalHistory": [
+        "Juvenile Idiopathic Arthritis (2022)"
+      ],
+      "reminders": [
+        {
+          "id": "rem-pat-1012-1",
+          "medicineName": "Prescribed Medication",
+          "dosage": "1 Dose",
+          "time": "09:00 AM",
+          "frequency": "Daily",
+          "isActive": true
+        }
+      ]
+    },
+    {
+      "id": "pat-1013",
+      "name": "Victor Hugo",
+      "email": "vhugo@example.com",
+      "phone": "+1 555-0313",
+      "dob": "1978-02-14",
+      "gender": "Male",
+      "bloodGroup": "O+",
+      "address": "12 Paris St, Boston MA 02115",
+      "qrCodeData": "MEDISYNC-PAT-1013",
+      "medicalHistory": [
+        "Generalized Epilepsy (2019)",
+        "Seizure Disorders"
+      ],
+      "reminders": [
+        {
+          "id": "rem-pat-1013-1",
+          "medicineName": "Prescribed Medication",
+          "dosage": "1 Dose",
+          "time": "09:00 AM",
+          "frequency": "Daily",
+          "isActive": true
+        }
+      ]
+    },
+    {
+      "id": "pat-1014",
+      "name": "Diana Prince",
+      "email": "diana.p@example.com",
+      "phone": "+1 555-0314",
+      "dob": "1992-05-08",
+      "gender": "Female",
+      "bloodGroup": "B+",
+      "address": "500 Atlantic Ave, Boston MA 02210",
+      "qrCodeData": "MEDISYNC-PAT-1014",
+      "medicalHistory": [
+        "Chronic Migraine with Aura (2021)"
+      ],
+      "reminders": [
+        {
+          "id": "rem-pat-1014-1",
+          "medicineName": "Prescribed Medication",
+          "dosage": "1 Dose",
+          "time": "09:00 AM",
+          "frequency": "Daily",
+          "isActive": true
+        }
+      ]
+    },
+    {
+      "id": "pat-1015",
+      "name": "Arthur Pendelton",
+      "email": "apendelton@example.com",
+      "phone": "+1 555-0315",
+      "dob": "1959-10-19",
+      "gender": "Male",
+      "bloodGroup": "A+",
+      "address": "33 Oxford St, Cambridge MA 02138",
+      "qrCodeData": "MEDISYNC-PAT-1015",
+      "medicalHistory": [
+        "Idiopathic Parkinson Disease (2023)"
+      ],
+      "reminders": [
+        {
+          "id": "rem-pat-1015-1",
+          "medicineName": "Prescribed Medication",
+          "dosage": "1 Dose",
+          "time": "09:00 AM",
+          "frequency": "Daily",
+          "isActive": true
+        }
+      ]
+    },
+    {
+      "id": "pat-1016",
+      "name": "Clara Oswald",
+      "email": "clara.neuropat@example.com",
+      "phone": "+1 555-0316",
+      "dob": "1995-04-03",
+      "gender": "Female",
+      "bloodGroup": "O-",
+      "address": "18 Time Lord Way, Boston MA 02110",
+      "qrCodeData": "MEDISYNC-PAT-1016",
+      "medicalHistory": [
+        "Relapsing-Remitting Multiple Sclerosis (2022)"
+      ],
+      "reminders": [
+        {
+          "id": "rem-pat-1016-1",
+          "medicineName": "Prescribed Medication",
+          "dosage": "1 Dose",
+          "time": "09:00 AM",
+          "frequency": "Daily",
+          "isActive": true
+        }
+      ]
+    },
+    {
+      "id": "pat-1017",
+      "name": "Benjamin Franklin",
+      "email": "bfranklin@example.com",
+      "phone": "+1 555-0317",
+      "dob": "1967-01-17",
+      "gender": "Male",
+      "bloodGroup": "AB+",
+      "address": "100 Freedom Trail, Boston MA 02108",
+      "qrCodeData": "MEDISYNC-PAT-1017",
+      "medicalHistory": [
+        "Trigeminal Neuralgia (2020)"
+      ],
+      "reminders": [
+        {
+          "id": "rem-pat-1017-1",
+          "medicineName": "Prescribed Medication",
+          "dosage": "1 Dose",
+          "time": "09:00 AM",
+          "frequency": "Daily",
+          "isActive": true
+        }
+      ]
+    },
+    {
+      "id": "pat-1018",
+      "name": "Hannah Abbott",
+      "email": "hannah.a@example.com",
+      "phone": "+1 555-0318",
+      "dob": "2000-08-11",
+      "gender": "Female",
+      "bloodGroup": "A-",
+      "address": "204 Huntington Ave, Boston MA 02115",
+      "qrCodeData": "MEDISYNC-PAT-1018",
+      "medicalHistory": [
+        "Post-Concussion Syndrome (2024)"
+      ],
+      "reminders": [
+        {
+          "id": "rem-pat-1018-1",
+          "medicineName": "Prescribed Medication",
+          "dosage": "1 Dose",
+          "time": "09:00 AM",
+          "frequency": "Daily",
+          "isActive": true
+        }
+      ]
+    },
+    {
+      "id": "pat-1019",
+      "name": "Robert Baratheon",
+      "email": "rbaratheon@example.com",
+      "phone": "+1 555-0319",
+      "dob": "1971-06-20",
+      "gender": "Male",
+      "bloodGroup": "O+",
+      "address": "1 Storms End Rd, Boston MA 02114",
+      "qrCodeData": "MEDISYNC-PAT-1019",
+      "medicalHistory": [
+        "Bilateral Knee Osteoarthritis (2021)"
+      ],
+      "reminders": [
+        {
+          "id": "rem-pat-1019-1",
+          "medicineName": "Prescribed Medication",
+          "dosage": "1 Dose",
+          "time": "09:00 AM",
+          "frequency": "Daily",
+          "isActive": true
+        }
+      ]
+    },
+    {
+      "id": "pat-1020",
+      "name": "Samantha Carter",
+      "email": "scarter@example.com",
+      "phone": "+1 555-0320",
+      "dob": "1997-03-15",
+      "gender": "Female",
+      "bloodGroup": "A+",
+      "address": "404 Stargate Way, Boston MA 02215",
+      "qrCodeData": "MEDISYNC-PAT-1020",
+      "medicalHistory": [
+        "Right ACL Reconstruction Recovery (2024)"
+      ],
+      "reminders": [
+        {
+          "id": "rem-pat-1020-1",
+          "medicineName": "Prescribed Medication",
+          "dosage": "1 Dose",
+          "time": "09:00 AM",
+          "frequency": "Daily",
+          "isActive": true
+        }
+      ]
+    },
+    {
+      "id": "pat-1021",
+      "name": "George Cooper",
+      "email": "gcooper@example.com",
+      "phone": "+1 555-0321",
+      "dob": "1980-09-02",
+      "gender": "Male",
+      "bloodGroup": "B-",
+      "address": "88 Medford St, Malden MA 02148",
+      "qrCodeData": "MEDISYNC-PAT-1021",
+      "medicalHistory": [
+        "L4-L5 Lumbar Disc Herniation (2023)"
+      ],
+      "reminders": [
+        {
+          "id": "rem-pat-1021-1",
+          "medicineName": "Prescribed Medication",
+          "dosage": "1 Dose",
+          "time": "09:00 AM",
+          "frequency": "Daily",
+          "isActive": true
+        }
+      ]
+    },
+    {
+      "id": "pat-1022",
+      "name": "Helen Mirren",
+      "email": "hmirren@example.com",
+      "phone": "+1 555-0322",
+      "dob": "1958-07-26",
+      "gender": "Female",
+      "bloodGroup": "O-",
+      "address": "12 Royal Row, Boston MA 02116",
+      "qrCodeData": "MEDISYNC-PAT-1022",
+      "medicalHistory": [
+        "Postmenopausal Osteoporosis (2020)"
+      ],
+      "reminders": [
+        {
+          "id": "rem-pat-1022-1",
+          "medicineName": "Prescribed Medication",
+          "dosage": "1 Dose",
+          "time": "09:00 AM",
+          "frequency": "Daily",
+          "isActive": true
+        }
+      ]
+    },
+    {
+      "id": "pat-1023",
+      "name": "Derek Shepherd",
+      "email": "dshepherd@example.com",
+      "phone": "+1 555-0323",
+      "dob": "1984-11-30",
+      "gender": "Male",
+      "bloodGroup": "AB-",
+      "address": "90 Grey St, Boston MA 02118",
+      "qrCodeData": "MEDISYNC-PAT-1023",
+      "medicalHistory": [
+        "Left Shoulder Rotator Cuff Tear (2023)"
+      ],
+      "reminders": [
+        {
+          "id": "rem-pat-1023-1",
+          "medicineName": "Prescribed Medication",
+          "dosage": "1 Dose",
+          "time": "09:00 AM",
+          "frequency": "Daily",
+          "isActive": true
+        }
+      ]
+    },
+    {
+      "id": "pat-1024",
+      "name": "Fiona Gallagher",
+      "email": "fgallagher@example.com",
+      "phone": "+1 555-0324",
+      "dob": "1998-05-04",
+      "gender": "Female",
+      "bloodGroup": "A-",
+      "address": "211 South End Ave, Boston MA 02118",
+      "qrCodeData": "MEDISYNC-PAT-1024",
+      "medicalHistory": [
+        "Lateral Malleolus Ankle Fracture Post-Op (2024)"
+      ],
+      "reminders": [
+        {
+          "id": "rem-pat-1024-1",
+          "medicineName": "Prescribed Medication",
+          "dosage": "1 Dose",
+          "time": "09:00 AM",
+          "frequency": "Daily",
+          "isActive": true
+        }
+      ]
+    },
+    {
+      "id": "pat-1025",
+      "name": "Gabriel Macht",
+      "email": "gmacht@example.com",
+      "phone": "+1 555-0325",
+      "dob": "1987-01-22",
+      "gender": "Male",
+      "bloodGroup": "O+",
+      "address": "77 Pearson Ave, Boston MA 02116",
+      "qrCodeData": "MEDISYNC-PAT-1025",
+      "medicalHistory": [
+        "Moderate Plaque Psoriasis (2021)"
+      ],
+      "reminders": [
+        {
+          "id": "rem-pat-1025-1",
+          "medicineName": "Prescribed Medication",
+          "dosage": "1 Dose",
+          "time": "09:00 AM",
+          "frequency": "Daily",
+          "isActive": true
+        }
+      ]
+    },
+    {
+      "id": "pat-1026",
+      "name": "Isabela Moner",
+      "email": "imoner@example.com",
+      "phone": "+1 555-0326",
+      "dob": "2004-07-10",
+      "gender": "Female",
+      "bloodGroup": "A+",
+      "address": "15 Newbury St, Boston MA 02116",
+      "qrCodeData": "MEDISYNC-PAT-1026",
+      "medicalHistory": [
+        "Severe Nodulocystic Acne (2023)"
+      ],
+      "reminders": [
+        {
+          "id": "rem-pat-1026-1",
+          "medicineName": "Prescribed Medication",
+          "dosage": "1 Dose",
+          "time": "09:00 AM",
+          "frequency": "Daily",
+          "isActive": true
+        }
+      ]
+    },
+    {
+      "id": "pat-1027",
+      "name": "Lucas Davenport",
+      "email": "ldavenport@example.com",
+      "phone": "+1 555-0327",
+      "dob": "1991-04-18",
+      "gender": "Male",
+      "bloodGroup": "B+",
+      "address": "302 Charles St, Boston MA 02114",
+      "qrCodeData": "MEDISYNC-PAT-1027",
+      "medicalHistory": [
+        "Atopic Eczema (2020)"
+      ],
+      "reminders": [
+        {
+          "id": "rem-pat-1027-1",
+          "medicineName": "Prescribed Medication",
+          "dosage": "1 Dose",
+          "time": "09:00 AM",
+          "frequency": "Daily",
+          "isActive": true
+        }
+      ]
+    },
+    {
+      "id": "pat-1028",
+      "name": "Mia Wallace",
+      "email": "mwallace@example.com",
+      "phone": "+1 555-0328",
+      "dob": "1993-10-09",
+      "gender": "Female",
+      "bloodGroup": "O-",
+      "address": "99 Pulp St, Boston MA 02111",
+      "qrCodeData": "MEDISYNC-PAT-1028",
+      "medicalHistory": [
+        "Facial Basal Cell Carcinoma Excision (2024)"
+      ],
+      "reminders": [
+        {
+          "id": "rem-pat-1028-1",
+          "medicineName": "Prescribed Medication",
+          "dosage": "1 Dose",
+          "time": "09:00 AM",
+          "frequency": "Daily",
+          "isActive": true
+        }
+      ]
+    },
+    {
+      "id": "pat-1029",
+      "name": "Oliver Queen",
+      "email": "oqueen@example.com",
+      "phone": "+1 555-0329",
+      "dob": "1989-08-01",
+      "gender": "Male",
+      "bloodGroup": "AB+",
+      "address": "10 Star City Way, Boston MA 02210",
+      "qrCodeData": "MEDISYNC-PAT-1029",
+      "medicalHistory": [
+        "Actinic Keratosis (2022)"
+      ],
+      "reminders": [
+        {
+          "id": "rem-pat-1029-1",
+          "medicineName": "Prescribed Medication",
+          "dosage": "1 Dose",
+          "time": "09:00 AM",
+          "frequency": "Daily",
+          "isActive": true
+        }
+      ]
+    },
+    {
+      "id": "pat-1030",
+      "name": "Penelope Cruz",
+      "email": "pcruz@example.com",
+      "phone": "+1 555-0330",
+      "dob": "1985-04-28",
+      "gender": "Female",
+      "bloodGroup": "A-",
+      "address": "66 Sunset Blvd, Boston MA 02115",
+      "qrCodeData": "MEDISYNC-PAT-1030",
+      "medicalHistory": [
+        "Alopecia Areata (2023)"
+      ],
+      "reminders": [
+        {
+          "id": "rem-pat-1030-1",
+          "medicineName": "Prescribed Medication",
+          "dosage": "1 Dose",
+          "time": "09:00 AM",
+          "frequency": "Daily",
+          "isActive": true
+        }
+      ]
+    },
+    {
+      "id": "pat-1031",
+      "name": "Emma Watson",
+      "email": "ewatson@example.com",
+      "phone": "+1 555-0331",
+      "dob": "1999-04-15",
+      "gender": "Female",
+      "bloodGroup": "O+",
+      "address": "12 Granger Way, Boston MA 02115",
+      "qrCodeData": "MEDISYNC-PAT-1031",
+      "medicalHistory": [
+        "Polycystic Ovary Syndrome (PCOS)",
+        "Endometriosis Stage II (2022)"
+      ],
+      "reminders": [
+        {
+          "id": "rem-pat-1031-1",
+          "medicineName": "Prescribed Medication",
+          "dosage": "1 Dose",
+          "time": "09:00 AM",
+          "frequency": "Daily",
+          "isActive": true
+        }
+      ]
+    },
+    {
+      "id": "pat-1032",
+      "name": "Rachel Green",
+      "email": "rgreen@example.com",
+      "phone": "+1 555-0332",
+      "dob": "1994-05-05",
+      "gender": "Female",
+      "bloodGroup": "A+",
+      "address": "90 Central Perk St, Boston MA 02116",
+      "qrCodeData": "MEDISYNC-PAT-1032",
+      "medicalHistory": [
+        "First Trimester Primigravida (11 weeks)"
+      ],
+      "reminders": [
+        {
+          "id": "rem-pat-1032-1",
+          "medicineName": "Prescribed Medication",
+          "dosage": "1 Dose",
+          "time": "09:00 AM",
+          "frequency": "Daily",
+          "isActive": true
+        }
+      ]
+    },
+    {
+      "id": "pat-1033",
+      "name": "Jessica Chastain",
+      "email": "jchastain@example.com",
+      "phone": "+1 555-0333",
+      "dob": "1988-03-24",
+      "gender": "Female",
+      "bloodGroup": "B+",
+      "address": "45 Interstellar Ave, Boston MA 02215",
+      "qrCodeData": "MEDISYNC-PAT-1033",
+      "medicalHistory": [
+        "Symptomatic Uterine Leiomyoma (2023)"
+      ],
+      "reminders": [
+        {
+          "id": "rem-pat-1033-1",
+          "medicineName": "Prescribed Medication",
+          "dosage": "1 Dose",
+          "time": "09:00 AM",
+          "frequency": "Daily",
+          "isActive": true
+        }
+      ]
+    },
+    {
+      "id": "pat-1034",
+      "name": "Amanda Seyfried",
+      "email": "aseyfried@example.com",
+      "phone": "+1 555-0334",
+      "dob": "1996-12-03",
+      "gender": "Female",
+      "bloodGroup": "O-",
+      "address": "11 Mamma Mia Way, Boston MA 02118",
+      "qrCodeData": "MEDISYNC-PAT-1034",
+      "medicalHistory": [
+        "Second Trimester Gestational Diabetes (2024)"
+      ],
+      "reminders": [
+        {
+          "id": "rem-pat-1034-1",
+          "medicineName": "Prescribed Medication",
+          "dosage": "1 Dose",
+          "time": "09:00 AM",
+          "frequency": "Daily",
+          "isActive": true
+        }
+      ]
+    },
+    {
+      "id": "pat-1035",
+      "name": "Charlotte York",
+      "email": "cyork@example.com",
+      "phone": "+1 555-0335",
+      "dob": "1990-09-12",
+      "gender": "Female",
+      "bloodGroup": "AB+",
+      "address": "80 Park Ave, Boston MA 02116",
+      "qrCodeData": "MEDISYNC-PAT-1035",
+      "medicalHistory": [
+        "Secondary Infertility Evaluation"
+      ],
+      "reminders": [
+        {
+          "id": "rem-pat-1035-1",
+          "medicineName": "Prescribed Medication",
+          "dosage": "1 Dose",
+          "time": "09:00 AM",
+          "frequency": "Daily",
+          "isActive": true
+        }
+      ]
+    },
+    {
+      "id": "pat-1036",
+      "name": "Grace Hopper",
+      "email": "ghopper@example.com",
+      "phone": "+1 555-0336",
+      "dob": "1964-12-09",
+      "gender": "Female",
+      "bloodGroup": "A-",
+      "address": "101 Code Way, Boston MA 02110",
+      "qrCodeData": "MEDISYNC-PAT-1036",
+      "medicalHistory": [
+        "Postmenopausal Osteopenia (2021)"
+      ],
+      "reminders": [
+        {
+          "id": "rem-pat-1036-1",
+          "medicineName": "Prescribed Medication",
+          "dosage": "1 Dose",
+          "time": "09:00 AM",
+          "frequency": "Daily",
+          "isActive": true
+        }
+      ]
+    },
+    {
+      "id": "pat-1037",
+      "name": "Walter White",
+      "email": "wwhite@example.com",
+      "phone": "+1 555-0337",
+      "dob": "1973-09-07",
+      "gender": "Male",
+      "bloodGroup": "O+",
+      "address": "308 Negra Arroyo, Boston MA 02118",
+      "qrCodeData": "MEDISYNC-PAT-1037",
+      "medicalHistory": [
+        "Non-Small Cell Lung Adenocarcinoma (2023)"
+      ],
+      "reminders": [
+        {
+          "id": "rem-pat-1037-1",
+          "medicineName": "Prescribed Medication",
+          "dosage": "1 Dose",
+          "time": "09:00 AM",
+          "frequency": "Daily",
+          "isActive": true
+        }
+      ]
+    },
+    {
+      "id": "pat-1038",
+      "name": "Diane Keaton",
+      "email": "dkeaton@example.com",
+      "phone": "+1 555-0338",
+      "dob": "1961-01-05",
+      "gender": "Female",
+      "bloodGroup": "A+",
+      "address": "77 Hall Ave, Boston MA 02116",
+      "qrCodeData": "MEDISYNC-PAT-1038",
+      "medicalHistory": [
+        "Invasive Ductal Carcinoma Breast (2022)"
+      ],
+      "reminders": [
+        {
+          "id": "rem-pat-1038-1",
+          "medicineName": "Prescribed Medication",
+          "dosage": "1 Dose",
+          "time": "09:00 AM",
+          "frequency": "Daily",
+          "isActive": true
+        }
+      ]
+    },
+    {
+      "id": "pat-1039",
+      "name": "Charles Xavier",
+      "email": "cxavier@example.com",
+      "phone": "+1 555-0339",
+      "dob": "1966-07-13",
+      "gender": "Male",
+      "bloodGroup": "B+",
+      "address": "1400 Westchester, Boston MA 02115",
+      "qrCodeData": "MEDISYNC-PAT-1039",
+      "medicalHistory": [
+        "Prostate Adenocarcinoma (Gleason 7) (2024)"
+      ],
+      "reminders": [
+        {
+          "id": "rem-pat-1039-1",
+          "medicineName": "Prescribed Medication",
+          "dosage": "1 Dose",
+          "time": "09:00 AM",
+          "frequency": "Daily",
+          "isActive": true
+        }
+      ]
+    },
+    {
+      "id": "pat-1040",
+      "name": "Evelyn Reed",
+      "email": "ereed@example.com",
+      "phone": "+1 555-0340",
+      "dob": "1969-03-29",
+      "gender": "Female",
+      "bloodGroup": "O-",
+      "address": "55 Elmwood, Boston MA 02138",
+      "qrCodeData": "MEDISYNC-PAT-1040",
+      "medicalHistory": [
+        "Colorectal Adenocarcinoma (2023)"
+      ],
+      "reminders": [
+        {
+          "id": "rem-pat-1040-1",
+          "medicineName": "Prescribed Medication",
+          "dosage": "1 Dose",
+          "time": "09:00 AM",
+          "frequency": "Daily",
+          "isActive": true
+        }
+      ]
+    },
+    {
+      "id": "pat-1041",
+      "name": "Frank Underwood",
+      "email": "funderwood@example.com",
+      "phone": "+1 555-0341",
+      "dob": "1972-10-14",
+      "gender": "Male",
+      "bloodGroup": "AB-",
+      "address": "1600 Penn St, Boston MA 02108",
+      "qrCodeData": "MEDISYNC-PAT-1041",
+      "medicalHistory": [
+        "Classical Hodgkin Lymphoma (Remission)"
+      ],
+      "reminders": [
+        {
+          "id": "rem-pat-1041-1",
+          "medicineName": "Prescribed Medication",
+          "dosage": "1 Dose",
+          "time": "09:00 AM",
+          "frequency": "Daily",
+          "isActive": true
+        }
+      ]
+    },
+    {
+      "id": "pat-1042",
+      "name": "Gloria Delgado",
+      "email": "gdelgado@example.com",
+      "phone": "+1 555-0342",
+      "dob": "1981-05-10",
+      "gender": "Female",
+      "bloodGroup": "A-",
+      "address": "22 Modern Way, Boston MA 02115",
+      "qrCodeData": "MEDISYNC-PAT-1042",
+      "medicalHistory": [
+        "Cutaneous Malignant Melanoma (2023)"
+      ],
+      "reminders": [
+        {
+          "id": "rem-pat-1042-1",
+          "medicineName": "Prescribed Medication",
+          "dosage": "1 Dose",
+          "time": "09:00 AM",
+          "frequency": "Daily",
+          "isActive": true
+        }
+      ]
+    },
+    {
+      "id": "pat-1043",
+      "name": "Bruce Wayne",
+      "email": "bwayne@example.com",
+      "phone": "+1 555-0343",
+      "dob": "1985-02-19",
+      "gender": "Male",
+      "bloodGroup": "O+",
+      "address": "100 Manor Hill, Boston MA 02116",
+      "qrCodeData": "MEDISYNC-PAT-1043",
+      "medicalHistory": [
+        "Major Depressive Disorder (2021)",
+        "Post-Traumatic Stress Disorder"
+      ],
+      "reminders": [
+        {
+          "id": "rem-pat-1043-1",
+          "medicineName": "Prescribed Medication",
+          "dosage": "1 Dose",
+          "time": "09:00 AM",
+          "frequency": "Daily",
+          "isActive": true
+        }
+      ]
+    },
+    {
+      "id": "pat-1044",
+      "name": "Natasha Romanoff",
+      "email": "nromanoff@example.com",
+      "phone": "+1 555-0344",
+      "dob": "1993-11-22",
+      "gender": "Female",
+      "bloodGroup": "A+",
+      "address": "7 Widow St, Boston MA 02110",
+      "qrCodeData": "MEDISYNC-PAT-1044",
+      "medicalHistory": [
+        "Generalized Anxiety Disorder (2022)"
+      ],
+      "reminders": [
+        {
+          "id": "rem-pat-1044-1",
+          "medicineName": "Prescribed Medication",
+          "dosage": "1 Dose",
+          "time": "09:00 AM",
+          "frequency": "Daily",
+          "isActive": true
+        }
+      ]
+    },
+    {
+      "id": "pat-1045",
+      "name": "Tony Stark",
+      "email": "tstark@example.com",
+      "phone": "+1 555-0345",
+      "dob": "1981-05-29",
+      "gender": "Male",
+      "bloodGroup": "B+",
+      "address": "10880 Malibu, Boston MA 02215",
+      "qrCodeData": "MEDISYNC-PAT-1045",
+      "medicalHistory": [
+        "Panic Disorder with Agoraphobia",
+        "Insomnia"
+      ],
+      "reminders": [
+        {
+          "id": "rem-pat-1045-1",
+          "medicineName": "Prescribed Medication",
+          "dosage": "1 Dose",
+          "time": "09:00 AM",
+          "frequency": "Daily",
+          "isActive": true
+        }
+      ]
+    },
+    {
+      "id": "pat-1046",
+      "name": "Wanda Maximoff",
+      "email": "wmaximoff@example.com",
+      "phone": "+1 555-0346",
+      "dob": "1998-02-10",
+      "gender": "Female",
+      "bloodGroup": "O-",
+      "address": "12 Westview, Boston MA 02138",
+      "qrCodeData": "MEDISYNC-PAT-1046",
+      "medicalHistory": [
+        "Bipolar II Disorder (2023)"
+      ],
+      "reminders": [
+        {
+          "id": "rem-pat-1046-1",
+          "medicineName": "Prescribed Medication",
+          "dosage": "1 Dose",
+          "time": "09:00 AM",
+          "frequency": "Daily",
+          "isActive": true
+        }
+      ]
+    },
+    {
+      "id": "pat-1047",
+      "name": "Peter Parker",
+      "email": "pparker@example.com",
+      "phone": "+1 555-0347",
+      "dob": "2005-08-10",
+      "gender": "Male",
+      "bloodGroup": "AB+",
+      "address": "20 Ingram St, Boston MA 02134",
+      "qrCodeData": "MEDISYNC-PAT-1047",
+      "medicalHistory": [
+        "Adult ADHD Combined Type (2022)"
+      ],
+      "reminders": [
+        {
+          "id": "rem-pat-1047-1",
+          "medicineName": "Prescribed Medication",
+          "dosage": "1 Dose",
+          "time": "09:00 AM",
+          "frequency": "Daily",
+          "isActive": true
+        }
+      ]
+    },
+    {
+      "id": "pat-1048",
+      "name": "Jane Foster",
+      "email": "jfoster@example.com",
+      "phone": "+1 555-0348",
+      "dob": "1991-06-01",
+      "gender": "Female",
+      "bloodGroup": "A-",
+      "address": "9 Asgard Rd, Boston MA 02139",
+      "qrCodeData": "MEDISYNC-PAT-1048",
+      "medicalHistory": [
+        "Adjustment Disorder with Anxious Mood"
+      ],
+      "reminders": [
+        {
+          "id": "rem-pat-1048-1",
+          "medicineName": "Prescribed Medication",
+          "dosage": "1 Dose",
+          "time": "09:00 AM",
+          "frequency": "Daily",
+          "isActive": true
+        }
+      ]
+    },
+    {
+      "id": "pat-1049",
+      "name": "Gregory House",
+      "email": "ghouse@example.com",
+      "phone": "+1 555-0349",
+      "dob": "1976-06-11",
+      "gender": "Male",
+      "bloodGroup": "O+",
+      "address": "221 Princeton, Boston MA 02118",
+      "qrCodeData": "MEDISYNC-PAT-1049",
+      "medicalHistory": [
+        "Laparoscopic Cholecystectomy Post-Op (2024)"
+      ],
+      "reminders": [
+        {
+          "id": "rem-pat-1049-1",
+          "medicineName": "Prescribed Medication",
+          "dosage": "1 Dose",
+          "time": "09:00 AM",
+          "frequency": "Daily",
+          "isActive": true
+        }
+      ]
+    },
+    {
+      "id": "pat-1050",
+      "name": "Irene Adler",
+      "email": "iadler@example.com",
+      "phone": "+1 555-0350",
+      "dob": "1990-03-08",
+      "gender": "Female",
+      "bloodGroup": "A+",
+      "address": "221B Baker St, Boston MA 02116",
+      "qrCodeData": "MEDISYNC-PAT-1050",
+      "medicalHistory": [
+        "Right Inguinal Hernia Mesh Repair (2023)"
+      ],
+      "reminders": [
+        {
+          "id": "rem-pat-1050-1",
+          "medicineName": "Prescribed Medication",
+          "dosage": "1 Dose",
+          "time": "09:00 AM",
+          "frequency": "Daily",
+          "isActive": true
+        }
+      ]
+    },
+    {
+      "id": "pat-1051",
+      "name": "Jack Sparrow",
+      "email": "jsparrow@example.com",
+      "phone": "+1 555-0351",
+      "dob": "1982-08-13",
+      "gender": "Male",
+      "bloodGroup": "B+",
+      "address": "1 Pearl Harbor, Boston MA 02210",
+      "qrCodeData": "MEDISYNC-PAT-1051",
+      "medicalHistory": [
+        "Acute Gangrenous Appendicitis Surgery (2024)"
+      ],
+      "reminders": [
+        {
+          "id": "rem-pat-1051-1",
+          "medicineName": "Prescribed Medication",
+          "dosage": "1 Dose",
+          "time": "09:00 AM",
+          "frequency": "Daily",
+          "isActive": true
+        }
+      ]
+    },
+    {
+      "id": "pat-1052",
+      "name": "Katherine Johnson",
+      "email": "kjohnson@example.com",
+      "phone": "+1 555-0352",
+      "dob": "1963-08-26",
+      "gender": "Female",
+      "bloodGroup": "O-",
+      "address": "300 NASA Way, Boston MA 02110",
+      "qrCodeData": "MEDISYNC-PAT-1052",
+      "medicalHistory": [
+        "Total Thyroidectomy for Multinodular Goiter"
+      ],
+      "reminders": [
+        {
+          "id": "rem-pat-1052-1",
+          "medicineName": "Prescribed Medication",
+          "dosage": "1 Dose",
+          "time": "09:00 AM",
+          "frequency": "Daily",
+          "isActive": true
+        }
+      ]
+    },
+    {
+      "id": "pat-1053",
+      "name": "Logan Wolverine",
+      "email": "lwolverine@example.com",
+      "phone": "+1 555-0353",
+      "dob": "1977-10-25",
+      "gender": "Male",
+      "bloodGroup": "AB-",
+      "address": "99 Weapon X, Boston MA 02138",
+      "qrCodeData": "MEDISYNC-PAT-1053",
+      "medicalHistory": [
+        "Small Bowel Resection Post-Trauma (2023)"
+      ],
+      "reminders": [
+        {
+          "id": "rem-pat-1053-1",
+          "medicineName": "Prescribed Medication",
+          "dosage": "1 Dose",
+          "time": "09:00 AM",
+          "frequency": "Daily",
+          "isActive": true
+        }
+      ]
+    },
+    {
+      "id": "pat-1054",
+      "name": "Mary Jane",
+      "email": "mjane@example.com",
+      "phone": "+1 555-0354",
+      "dob": "2000-01-20",
+      "gender": "Female",
+      "bloodGroup": "A-",
+      "address": "88 Queens Blvd, Boston MA 02134",
+      "qrCodeData": "MEDISYNC-PAT-1054",
+      "medicalHistory": [
+        "Gallstone Pancreatitis S/P ERCP (2024)"
+      ],
+      "reminders": [
+        {
+          "id": "rem-pat-1054-1",
+          "medicineName": "Prescribed Medication",
+          "dosage": "1 Dose",
+          "time": "09:00 AM",
+          "frequency": "Daily",
+          "isActive": true
+        }
+      ]
+    },
+    {
+      "id": "pat-1055",
+      "name": "James Bond",
+      "email": "jbond@example.com",
+      "phone": "+1 555-0355",
+      "dob": "1979-11-11",
+      "gender": "Male",
+      "bloodGroup": "O+",
+      "address": "007 MI6 Way, Boston MA 02108",
+      "qrCodeData": "MEDISYNC-PAT-1055",
+      "medicalHistory": [
+        "Bilateral Cataract Phacoemulsification (2024)"
+      ],
+      "reminders": [
+        {
+          "id": "rem-pat-1055-1",
+          "medicineName": "Prescribed Medication",
+          "dosage": "1 Dose",
+          "time": "09:00 AM",
+          "frequency": "Daily",
+          "isActive": true
+        }
+      ]
+    },
+    {
+      "id": "pat-1056",
+      "name": "Laura Croft",
+      "email": "lcroft@example.com",
+      "phone": "+1 555-0356",
+      "dob": "1994-02-14",
+      "gender": "Female",
+      "bloodGroup": "A+",
+      "address": "1 Croft Manor, Boston MA 02116",
+      "qrCodeData": "MEDISYNC-PAT-1056",
+      "medicalHistory": [
+        "Primary Open-Angle Glaucoma (2022)"
+      ],
+      "reminders": [
+        {
+          "id": "rem-pat-1056-1",
+          "medicineName": "Prescribed Medication",
+          "dosage": "1 Dose",
+          "time": "09:00 AM",
+          "frequency": "Daily",
+          "isActive": true
+        }
+      ]
+    },
+    {
+      "id": "pat-1057",
+      "name": "Michael Scott",
+      "email": "mscott@example.com",
+      "phone": "+1 555-0357",
+      "dob": "1978-03-15",
+      "gender": "Male",
+      "bloodGroup": "B+",
+      "address": "1725 Slough Ave, Boston MA 02138",
+      "qrCodeData": "MEDISYNC-PAT-1057",
+      "medicalHistory": [
+        "Non-Proliferative Diabetic Retinopathy (2023)"
+      ],
+      "reminders": [
+        {
+          "id": "rem-pat-1057-1",
+          "medicineName": "Prescribed Medication",
+          "dosage": "1 Dose",
+          "time": "09:00 AM",
+          "frequency": "Daily",
+          "isActive": true
+        }
+      ]
+    },
+    {
+      "id": "pat-1058",
+      "name": "Nina Dobrev",
+      "email": "ndobrev@example.com",
+      "phone": "+1 555-0358",
+      "dob": "1997-01-09",
+      "gender": "Female",
+      "bloodGroup": "O-",
+      "address": "33 Mystic Falls, Boston MA 02115",
+      "qrCodeData": "MEDISYNC-PAT-1058",
+      "medicalHistory": [
+        "Keratoconus S/P Corneal Cross-linking"
+      ],
+      "reminders": [
+        {
+          "id": "rem-pat-1058-1",
+          "medicineName": "Prescribed Medication",
+          "dosage": "1 Dose",
+          "time": "09:00 AM",
+          "frequency": "Daily",
+          "isActive": true
+        }
+      ]
+    },
+    {
+      "id": "pat-1059",
+      "name": "Oscar Isaac",
+      "email": "oisaac@example.com",
+      "phone": "+1 555-0359",
+      "dob": "1983-03-09",
+      "gender": "Male",
+      "bloodGroup": "AB+",
+      "address": "44 Moon Knight St, Boston MA 02215",
+      "qrCodeData": "MEDISYNC-PAT-1059",
+      "medicalHistory": [
+        "Dry Age-Related Macular Degeneration (2022)"
+      ],
+      "reminders": [
+        {
+          "id": "rem-pat-1059-1",
+          "medicineName": "Prescribed Medication",
+          "dosage": "1 Dose",
+          "time": "09:00 AM",
+          "frequency": "Daily",
+          "isActive": true
+        }
+      ]
+    },
+    {
+      "id": "pat-1060",
+      "name": "Paige Matthews",
+      "email": "pmatthews@example.com",
+      "phone": "+1 555-0360",
+      "dob": "1995-10-31",
+      "gender": "Female",
+      "bloodGroup": "A-",
+      "address": "77 Halliwell Manor, Boston MA 02110",
+      "qrCodeData": "MEDISYNC-PAT-1060",
+      "medicalHistory": [
+        "Severe Evaporative Dry Eye Syndrome (2023)"
+      ],
+      "reminders": [
+        {
+          "id": "rem-pat-1060-1",
+          "medicineName": "Prescribed Medication",
+          "dosage": "1 Dose",
+          "time": "09:00 AM",
+          "frequency": "Daily",
+          "isActive": true
+        }
+      ]
+    }
+  ],
+  "doctors": [
+    {
+      "id": "doc-1",
+      "name": "Dr. Sarah Jenkins",
+      "email": "doctor@medisync.com",
+      "specialization": "Interventional Cardiology",
+      "department": "Cardiology",
+      "consultationFee": 150,
+      "earnings": 1250,
+      "availableDays": [
+        "Monday",
+        "Wednesday",
+        "Friday"
+      ]
+    },
+    {
+      "id": "doc-2",
+      "name": "Dr. Alex Mercer",
+      "email": "pediatrician@medisync.com",
+      "specialization": "Pediatric Allergy",
+      "department": "Pediatrics",
+      "consultationFee": 120,
+      "earnings": 840,
+      "availableDays": [
+        "Tuesday",
+        "Thursday"
+      ]
+    },
+    {
+      "id": "doc-3",
+      "name": "Dr. Marcus Vance",
+      "email": "neurologist@medisync.com",
+      "specialization": "Neuro-Oncology & Brain Surgery",
+      "department": "Neurology",
+      "consultationFee": 180,
+      "earnings": 1620,
+      "availableDays": [
+        "Monday",
+        "Tuesday",
+        "Thursday"
+      ]
+    },
+    {
+      "id": "doc-4",
+      "name": "Dr. Elena Rostova",
+      "email": "orthopedics@medisync.com",
+      "specialization": "Joint Reconstruction & Trauma",
+      "department": "Orthopedics",
+      "consultationFee": 160,
+      "earnings": 1280,
+      "availableDays": [
+        "Wednesday",
+        "Thursday",
+        "Friday"
+      ]
+    },
+    {
+      "id": "doc-5",
+      "name": "Dr. Rajesh Kumar",
+      "email": "dermatology@medisync.com",
+      "specialization": "Clinical & Cosmetic Dermatology",
+      "department": "Dermatology",
+      "consultationFee": 130,
+      "earnings": 910,
+      "availableDays": [
+        "Monday",
+        "Wednesday",
+        "Saturday"
+      ]
+    },
+    {
+      "id": "doc-6",
+      "name": "Dr. Sophia Chen",
+      "email": "obgyn@medisync.com",
+      "specialization": "Reproductive Endocrinology",
+      "department": "Gynecology & Obstetrics",
+      "consultationFee": 155,
+      "earnings": 1085,
+      "availableDays": [
+        "Tuesday",
+        "Friday"
+      ]
+    },
+    {
+      "id": "doc-7",
+      "name": "Dr. David Miller",
+      "email": "oncology@medisync.com",
+      "specialization": "Radiation Oncology & Immunotherapy",
+      "department": "Oncology",
+      "consultationFee": 200,
+      "earnings": 1800,
+      "availableDays": [
+        "Monday",
+        "Thursday"
+      ]
+    },
+    {
+      "id": "doc-8",
+      "name": "Dr. Priya Sharma",
+      "email": "psychiatry@medisync.com",
+      "specialization": "Behavioral Health & Neuropsychiatry",
+      "department": "Psychiatry",
+      "consultationFee": 140,
+      "earnings": 980,
+      "availableDays": [
+        "Tuesday",
+        "Wednesday",
+        "Friday"
+      ]
+    },
+    {
+      "id": "doc-9",
+      "name": "Dr. Robert Taylor",
+      "email": "surgery@medisync.com",
+      "specialization": "Minimally Invasive Surgery",
+      "department": "General Surgery",
+      "consultationFee": 175,
+      "earnings": 1400,
+      "availableDays": [
+        "Monday",
+        "Friday"
+      ]
+    },
+    {
+      "id": "doc-10",
+      "name": "Dr. Emily White",
+      "email": "ophthalmology@medisync.com",
+      "specialization": "Cataract & Refractive Eye Surgery",
+      "department": "Ophthalmology",
+      "consultationFee": 145,
+      "earnings": 1015,
+      "availableDays": [
+        "Tuesday",
+        "Thursday",
+        "Saturday"
+      ]
+    }
+  ],
+  "departments": [
+    {
+      "id": "dept-1",
+      "name": "Cardiology",
+      "description": "Comprehensive cardiac screening, diagnostics, angioplasty, and surgical consultation.",
+      "headOfDept": "Dr. Sarah Jenkins"
+    },
+    {
+      "id": "dept-2",
+      "name": "Pediatrics",
+      "description": "General pediatric wellness, immunizations, pediatric allergy care, and developmental screenings.",
+      "headOfDept": "Dr. Alex Mercer"
+    },
+    {
+      "id": "dept-3",
+      "name": "Neurology",
+      "description": "Brain tumor management, epilepsy, stroke unit, and neurovascular intervention.",
+      "headOfDept": "Dr. Marcus Vance"
+    },
+    {
+      "id": "dept-4",
+      "name": "Orthopedics",
+      "description": "Joint replacement, arthroscopy, bone fractures, and spine rehabilitation.",
+      "headOfDept": "Dr. Elena Rostova"
+    },
+    {
+      "id": "dept-5",
+      "name": "Dermatology",
+      "description": "Skin disease diagnosis, dermatopathology, laser surgery, and cosmetic procedures.",
+      "headOfDept": "Dr. Rajesh Kumar"
+    },
+    {
+      "id": "dept-6",
+      "name": "Gynecology & Obstetrics",
+      "description": "Maternal-fetal medicine, prenatal care, fertility treatment, and minimally invasive surgery.",
+      "headOfDept": "Dr. Sophia Chen"
+    },
+    {
+      "id": "dept-7",
+      "name": "Oncology",
+      "description": "Comprehensive cancer treatment, chemotherapy, radiation therapy, and tumor board review.",
+      "headOfDept": "Dr. David Miller"
+    },
+    {
+      "id": "dept-8",
+      "name": "Psychiatry",
+      "description": "Adult & adolescent psychiatry, cognitive therapy, addiction recovery, and behavioral health.",
+      "headOfDept": "Dr. Priya Sharma"
+    },
+    {
+      "id": "dept-9",
+      "name": "General Surgery",
+      "description": "Laparoscopic procedures, trauma care, GI surgeries, and surgical critical care.",
+      "headOfDept": "Dr. Robert Taylor"
+    },
+    {
+      "id": "dept-10",
+      "name": "Ophthalmology",
+      "description": "Cataract extraction, laser vision correction, glaucoma treatment, and retinal repair.",
+      "headOfDept": "Dr. Emily White"
+    },
+    {
+      "id": "dept-11",
+      "name": "Pharmacy",
+      "description": "In-hospital dispensing, medicine compound matching, and automated patient medication reminders.",
+      "headOfDept": "Marcus Brody"
+    },
+    {
+      "id": "dept-12",
+      "name": "Laboratory",
+      "description": "Hematology, biochemistry, advanced lipid panel, blood work, and molecular diagnostics.",
+      "headOfDept": "Dr. Stephen Higgins"
+    }
+  ],
+  "appointments": [
+    {
+      "id": "apt-1",
+      "patientId": "pat-1001",
+      "patientName": "John Doe",
+      "doctorId": "doc-1",
+      "doctorName": "Dr. Sarah Jenkins",
+      "dateTime": "2026-07-10T10:00",
+      "status": "completed",
+      "reason": "Monthly cardiac arterial status review",
+      "type": "online",
+      "queueNumber": 1
+    },
+    {
+      "id": "apt-2",
+      "patientId": "pat-1002",
+      "patientName": "Alice Johnson",
+      "doctorId": "doc-1",
+      "doctorName": "Dr. Sarah Jenkins",
+      "dateTime": "2026-07-11T10:00",
+      "status": "accepted",
+      "reason": "Hypertension screening and high vitals review",
+      "type": "online",
+      "queueNumber": 2
+    },
+    {
+      "id": "apt-3",
+      "patientId": "pat-1003",
+      "patientName": "Marcus Thorne",
+      "doctorId": "doc-1",
+      "doctorName": "Dr. Sarah Jenkins",
+      "dateTime": "2026-07-12T10:00",
+      "status": "accepted",
+      "reason": "Atrial fibrillation Holter monitor review",
+      "type": "walk-in",
+      "queueNumber": 3
+    },
+    {
+      "id": "apt-4",
+      "patientId": "pat-1004",
+      "patientName": "Eleanor Vance",
+      "doctorId": "doc-1",
+      "doctorName": "Dr. Sarah Jenkins",
+      "dateTime": "2026-07-13T10:00",
+      "status": "pending",
+      "reason": "Coronary artery disease lipid evaluation",
+      "type": "online",
+      "queueNumber": 4
+    },
+    {
+      "id": "apt-5",
+      "patientId": "pat-1005",
+      "patientName": "Samuel Wright",
+      "doctorId": "doc-1",
+      "doctorName": "Dr. Sarah Jenkins",
+      "dateTime": "2026-07-14T10:00",
+      "status": "completed",
+      "reason": "Heart failure medication titration checkup",
+      "type": "walk-in",
+      "queueNumber": 5
+    },
+    {
+      "id": "apt-6",
+      "patientId": "pat-1006",
+      "patientName": "Beatrice Gable",
+      "doctorId": "doc-1",
+      "doctorName": "Dr. Sarah Jenkins",
+      "dateTime": "2026-07-15T10:00",
+      "status": "pending",
+      "reason": "Angina pectoris stress test review",
+      "type": "online",
+      "queueNumber": 6
+    },
+    {
+      "id": "apt-7",
+      "patientId": "pat-1007",
+      "patientName": "Liam Hemsworth Jr",
+      "doctorId": "doc-2",
+      "doctorName": "Dr. Alex Mercer",
+      "dateTime": "2026-07-10T10:00",
+      "status": "completed",
+      "reason": "Pediatric asthma inhaler adjustment",
+      "type": "walk-in",
+      "queueNumber": 1
+    },
+    {
+      "id": "apt-8",
+      "patientId": "pat-1008",
+      "patientName": "Sophia Martinez",
+      "doctorId": "doc-2",
+      "doctorName": "Dr. Alex Mercer",
+      "dateTime": "2026-07-11T10:00",
+      "status": "accepted",
+      "reason": "Eczema flare-up & topical allergy check",
+      "type": "online",
+      "queueNumber": 2
+    },
+    {
+      "id": "apt-9",
+      "patientId": "pat-1009",
+      "patientName": "Ethan Hawkins",
+      "doctorId": "doc-2",
+      "doctorName": "Dr. Alex Mercer",
+      "dateTime": "2026-07-12T10:00",
+      "status": "pending",
+      "reason": "Type 1 diabetes HbA1c review",
+      "type": "walk-in",
+      "queueNumber": 3
+    },
+    {
+      "id": "apt-10",
+      "patientId": "pat-1010",
+      "patientName": "Chloe Bennett",
+      "doctorId": "doc-2",
+      "doctorName": "Dr. Alex Mercer",
+      "dateTime": "2026-07-13T10:00",
+      "status": "completed",
+      "reason": "Recurrent otitis media follow-up",
+      "type": "online",
+      "queueNumber": 4
+    },
+    {
+      "id": "apt-11",
+      "patientId": "pat-1011",
+      "patientName": "Noah Patel",
+      "doctorId": "doc-2",
+      "doctorName": "Dr. Alex Mercer",
+      "dateTime": "2026-07-14T10:00",
+      "status": "accepted",
+      "reason": "Pediatric wellness & growth milestone check",
+      "type": "walk-in",
+      "queueNumber": 5
+    },
+    {
+      "id": "apt-12",
+      "patientId": "pat-1012",
+      "patientName": "Olivia Ruiz",
+      "doctorId": "doc-2",
+      "doctorName": "Dr. Alex Mercer",
+      "dateTime": "2026-07-15T10:00",
+      "status": "pending",
+      "reason": "Juvenile arthritis joint mobility evaluation",
+      "type": "online",
+      "queueNumber": 6
+    },
+    {
+      "id": "apt-13",
+      "patientId": "pat-1013",
+      "patientName": "Victor Hugo",
+      "doctorId": "doc-3",
+      "doctorName": "Dr. Marcus Vance",
+      "dateTime": "2026-07-10T10:00",
+      "status": "completed",
+      "reason": "Seizure frequency log & EEG review",
+      "type": "walk-in",
+      "queueNumber": 1
+    },
+    {
+      "id": "apt-14",
+      "patientId": "pat-1014",
+      "patientName": "Diana Prince",
+      "doctorId": "doc-3",
+      "doctorName": "Dr. Marcus Vance",
+      "dateTime": "2026-07-11T10:00",
+      "status": "accepted",
+      "reason": "Chronic migraine prophylaxis check",
+      "type": "online",
+      "queueNumber": 2
+    },
+    {
+      "id": "apt-15",
+      "patientId": "pat-1015",
+      "patientName": "Arthur Pendelton",
+      "doctorId": "doc-3",
+      "doctorName": "Dr. Marcus Vance",
+      "dateTime": "2026-07-12T10:00",
+      "status": "pending",
+      "reason": "Parkinsons motor assessment & L-dopa adjustment",
+      "type": "walk-in",
+      "queueNumber": 3
+    },
+    {
+      "id": "apt-16",
+      "patientId": "pat-1016",
+      "patientName": "Clara Oswald",
+      "doctorId": "doc-3",
+      "doctorName": "Dr. Marcus Vance",
+      "dateTime": "2026-07-13T10:00",
+      "status": "completed",
+      "reason": "Multiple sclerosis MRI brain lesion check",
+      "type": "online",
+      "queueNumber": 4
+    },
+    {
+      "id": "apt-17",
+      "patientId": "pat-1017",
+      "patientName": "Benjamin Franklin",
+      "doctorId": "doc-3",
+      "doctorName": "Dr. Marcus Vance",
+      "dateTime": "2026-07-14T10:00",
+      "status": "accepted",
+      "reason": "Trigeminal neuralgia pain relief evaluation",
+      "type": "walk-in",
+      "queueNumber": 5
+    },
+    {
+      "id": "apt-18",
+      "patientId": "pat-1018",
+      "patientName": "Hannah Abbott",
+      "doctorId": "doc-3",
+      "doctorName": "Dr. Marcus Vance",
+      "dateTime": "2026-07-15T10:00",
+      "status": "pending",
+      "reason": "Post-concussion cognitive & balance check",
+      "type": "online",
+      "queueNumber": 6
+    },
+    {
+      "id": "apt-19",
+      "patientId": "pat-1019",
+      "patientName": "Robert Baratheon",
+      "doctorId": "doc-4",
+      "doctorName": "Dr. Elena Rostova",
+      "dateTime": "2026-07-10T10:00",
+      "status": "completed",
+      "reason": "Bilateral knee osteoarthritis injection review",
+      "type": "walk-in",
+      "queueNumber": 1
+    },
+    {
+      "id": "apt-20",
+      "patientId": "pat-1020",
+      "patientName": "Samantha Carter",
+      "doctorId": "doc-4",
+      "doctorName": "Dr. Elena Rostova",
+      "dateTime": "2026-07-11T10:00",
+      "status": "accepted",
+      "reason": "ACL reconstruction post-op physical therapy review",
+      "type": "online",
+      "queueNumber": 2
+    },
+    {
+      "id": "apt-21",
+      "patientId": "pat-1021",
+      "patientName": "George Cooper",
+      "doctorId": "doc-4",
+      "doctorName": "Dr. Elena Rostova",
+      "dateTime": "2026-07-12T10:00",
+      "status": "pending",
+      "reason": "Lumbar disc hernia sciatica follow-up",
+      "type": "walk-in",
+      "queueNumber": 3
+    },
+    {
+      "id": "apt-22",
+      "patientId": "pat-1022",
+      "patientName": "Helen Mirren",
+      "doctorId": "doc-4",
+      "doctorName": "Dr. Elena Rostova",
+      "dateTime": "2026-07-13T10:00",
+      "status": "completed",
+      "reason": "Osteoporosis DEXA scan review",
+      "type": "online",
+      "queueNumber": 4
+    },
+    {
+      "id": "apt-23",
+      "patientId": "pat-1023",
+      "patientName": "Derek Shepherd",
+      "doctorId": "doc-4",
+      "doctorName": "Dr. Elena Rostova",
+      "dateTime": "2026-07-14T10:00",
+      "status": "accepted",
+      "reason": "Rotator cuff tear MRI consultation",
+      "type": "walk-in",
+      "queueNumber": 5
+    },
+    {
+      "id": "apt-24",
+      "patientId": "pat-1024",
+      "patientName": "Fiona Gallagher",
+      "doctorId": "doc-4",
+      "doctorName": "Dr. Elena Rostova",
+      "dateTime": "2026-07-15T10:00",
+      "status": "pending",
+      "reason": "Ankle fracture cast removal & X-ray check",
+      "type": "online",
+      "queueNumber": 6
+    },
+    {
+      "id": "apt-25",
+      "patientId": "pat-1025",
+      "patientName": "Gabriel Macht",
+      "doctorId": "doc-5",
+      "doctorName": "Dr. Rajesh Kumar",
+      "dateTime": "2026-07-10T10:00",
+      "status": "completed",
+      "reason": "Psoriasis biologics therapy evaluation",
+      "type": "online",
+      "queueNumber": 1
+    },
+    {
+      "id": "apt-26",
+      "patientId": "pat-1026",
+      "patientName": "Isabela Moner",
+      "doctorId": "doc-5",
+      "doctorName": "Dr. Rajesh Kumar",
+      "dateTime": "2026-07-11T10:00",
+      "status": "accepted",
+      "reason": "Cystic acne isotretinoin checkup",
+      "type": "walk-in",
+      "queueNumber": 2
+    },
+    {
+      "id": "apt-27",
+      "patientId": "pat-1027",
+      "patientName": "Lucas Davenport",
+      "doctorId": "doc-5",
+      "doctorName": "Dr. Rajesh Kumar",
+      "dateTime": "2026-07-12T10:00",
+      "status": "pending",
+      "reason": "Eczema skin barrier ointment review",
+      "type": "online",
+      "queueNumber": 3
+    },
+    {
+      "id": "apt-28",
+      "patientId": "pat-1028",
+      "patientName": "Mia Wallace",
+      "doctorId": "doc-5",
+      "doctorName": "Dr. Rajesh Kumar",
+      "dateTime": "2026-07-13T10:00",
+      "status": "completed",
+      "reason": "Facial basal cell carcinoma post-op clearance",
+      "type": "walk-in",
+      "queueNumber": 4
+    },
+    {
+      "id": "apt-29",
+      "patientId": "pat-1029",
+      "patientName": "Oliver Queen",
+      "doctorId": "doc-5",
+      "doctorName": "Dr. Rajesh Kumar",
+      "dateTime": "2026-07-14T10:00",
+      "status": "accepted",
+      "reason": "Actinic keratosis liquid nitrogen checkup",
+      "type": "online",
+      "queueNumber": 5
+    },
+    {
+      "id": "apt-30",
+      "patientId": "pat-1030",
+      "patientName": "Penelope Cruz",
+      "doctorId": "doc-5",
+      "doctorName": "Dr. Rajesh Kumar",
+      "dateTime": "2026-07-15T10:00",
+      "status": "pending",
+      "reason": "Alopecia scalp steroid injection follow-up",
+      "type": "walk-in",
+      "queueNumber": 6
+    },
+    {
+      "id": "apt-31",
+      "patientId": "pat-1031",
+      "patientName": "Emma Watson",
+      "doctorId": "doc-6",
+      "doctorName": "Dr. Sophia Chen",
+      "dateTime": "2026-07-10T10:00",
+      "status": "completed",
+      "reason": "PCOS hormonal profile & pelvic ultrasound",
+      "type": "online",
+      "queueNumber": 1
+    },
+    {
+      "id": "apt-32",
+      "patientId": "pat-1032",
+      "patientName": "Rachel Green",
+      "doctorId": "doc-6",
+      "doctorName": "Dr. Sophia Chen",
+      "dateTime": "2026-07-11T10:00",
+      "status": "accepted",
+      "reason": "11-week prenatal ultrasound checkup",
+      "type": "walk-in",
+      "queueNumber": 2
+    },
+    {
+      "id": "apt-33",
+      "patientId": "pat-1033",
+      "patientName": "Jessica Chastain",
+      "doctorId": "doc-6",
+      "doctorName": "Dr. Sophia Chen",
+      "dateTime": "2026-07-12T10:00",
+      "status": "pending",
+      "reason": "Uterine fibroid size monitoring",
+      "type": "online",
+      "queueNumber": 3
+    },
+    {
+      "id": "apt-34",
+      "patientId": "pat-1034",
+      "patientName": "Amanda Seyfried",
+      "doctorId": "doc-6",
+      "doctorName": "Dr. Sophia Chen",
+      "dateTime": "2026-07-13T10:00",
+      "status": "completed",
+      "reason": "Gestational diabetes glucose log review",
+      "type": "walk-in",
+      "queueNumber": 4
+    },
+    {
+      "id": "apt-35",
+      "patientId": "pat-1035",
+      "patientName": "Charlotte York",
+      "doctorId": "doc-6",
+      "doctorName": "Dr. Sophia Chen",
+      "dateTime": "2026-07-14T10:00",
+      "status": "accepted",
+      "reason": "Infertility workup & follicle scan",
+      "type": "online",
+      "queueNumber": 5
+    },
+    {
+      "id": "apt-36",
+      "patientId": "pat-1036",
+      "patientName": "Grace Hopper",
+      "doctorId": "doc-6",
+      "doctorName": "Dr. Sophia Chen",
+      "dateTime": "2026-07-15T10:00",
+      "status": "pending",
+      "reason": "Postmenopausal wellness & bone density check",
+      "type": "walk-in",
+      "queueNumber": 6
+    },
+    {
+      "id": "apt-37",
+      "patientId": "pat-1037",
+      "patientName": "Walter White",
+      "doctorId": "doc-7",
+      "doctorName": "Dr. David Miller",
+      "dateTime": "2026-07-10T10:00",
+      "status": "completed",
+      "reason": "Lung adenocarcinoma chemotherapy cycle 3 review",
+      "type": "walk-in",
+      "queueNumber": 1
+    },
+    {
+      "id": "apt-38",
+      "patientId": "pat-1038",
+      "patientName": "Diane Keaton",
+      "doctorId": "doc-7",
+      "doctorName": "Dr. David Miller",
+      "dateTime": "2026-07-11T10:00",
+      "status": "accepted",
+      "reason": "Breast cancer post-lumpectomy radiation plan",
+      "type": "online",
+      "queueNumber": 2
+    },
+    {
+      "id": "apt-39",
+      "patientId": "pat-1039",
+      "patientName": "Charles Xavier",
+      "doctorId": "doc-7",
+      "doctorName": "Dr. David Miller",
+      "dateTime": "2026-07-12T10:00",
+      "status": "pending",
+      "reason": "Prostate PSA marker & androgen therapy",
+      "type": "walk-in",
+      "queueNumber": 3
+    },
+    {
+      "id": "apt-40",
+      "patientId": "pat-1040",
+      "patientName": "Evelyn Reed",
+      "doctorId": "doc-7",
+      "doctorName": "Dr. David Miller",
+      "dateTime": "2026-07-13T10:00",
+      "status": "completed",
+      "reason": "Colorectal post-hemicolectomy oncology scan",
+      "type": "online",
+      "queueNumber": 4
+    },
+    {
+      "id": "apt-41",
+      "patientId": "pat-1041",
+      "patientName": "Frank Underwood",
+      "doctorId": "doc-7",
+      "doctorName": "Dr. David Miller",
+      "dateTime": "2026-07-14T10:00",
+      "status": "accepted",
+      "reason": "Hodgkin lymphoma 6-month remission check",
+      "type": "walk-in",
+      "queueNumber": 5
+    },
+    {
+      "id": "apt-42",
+      "patientId": "pat-1042",
+      "patientName": "Gloria Delgado",
+      "doctorId": "doc-7",
+      "doctorName": "Dr. David Miller",
+      "dateTime": "2026-07-15T10:00",
+      "status": "pending",
+      "reason": "Melanoma sentinel node biopsy results",
+      "type": "online",
+      "queueNumber": 6
+    },
+    {
+      "id": "apt-43",
+      "patientId": "pat-1043",
+      "patientName": "Bruce Wayne",
+      "doctorId": "doc-8",
+      "doctorName": "Dr. Priya Sharma",
+      "dateTime": "2026-07-10T10:00",
+      "status": "completed",
+      "reason": "PTSD cognitive behavioral therapy check",
+      "type": "online",
+      "queueNumber": 1
+    },
+    {
+      "id": "apt-44",
+      "patientId": "pat-1044",
+      "patientName": "Natasha Romanoff",
+      "doctorId": "doc-8",
+      "doctorName": "Dr. Priya Sharma",
+      "dateTime": "2026-07-11T10:00",
+      "status": "accepted",
+      "reason": "Generalized anxiety disorder SSRI review",
+      "type": "online",
+      "queueNumber": 2
+    },
+    {
+      "id": "apt-45",
+      "patientId": "pat-1045",
+      "patientName": "Tony Stark",
+      "doctorId": "doc-8",
+      "doctorName": "Dr. Priya Sharma",
+      "dateTime": "2026-07-12T10:00",
+      "status": "pending",
+      "reason": "Panic disorder & insomnia sleep hygiene check",
+      "type": "walk-in",
+      "queueNumber": 3
+    },
+    {
+      "id": "apt-46",
+      "patientId": "pat-1046",
+      "patientName": "Wanda Maximoff",
+      "doctorId": "doc-8",
+      "doctorName": "Dr. Priya Sharma",
+      "dateTime": "2026-07-13T10:00",
+      "status": "completed",
+      "reason": "Bipolar II mood stabilizer mood log check",
+      "type": "online",
+      "queueNumber": 4
+    },
+    {
+      "id": "apt-47",
+      "patientId": "pat-1047",
+      "patientName": "Peter Parker",
+      "doctorId": "doc-8",
+      "doctorName": "Dr. Priya Sharma",
+      "dateTime": "2026-07-14T10:00",
+      "status": "accepted",
+      "reason": "Adult ADHD stimulant medication check",
+      "type": "walk-in",
+      "queueNumber": 5
+    },
+    {
+      "id": "apt-48",
+      "patientId": "pat-1048",
+      "patientName": "Jane Foster",
+      "doctorId": "doc-8",
+      "doctorName": "Dr. Priya Sharma",
+      "dateTime": "2026-07-15T10:00",
+      "status": "pending",
+      "reason": "Adjustment disorder stress management follow-up",
+      "type": "online",
+      "queueNumber": 6
+    },
+    {
+      "id": "apt-49",
+      "patientId": "pat-1049",
+      "patientName": "Gregory House",
+      "doctorId": "doc-9",
+      "doctorName": "Dr. Robert Taylor",
+      "dateTime": "2026-07-10T10:00",
+      "status": "completed",
+      "reason": "Cholecystectomy post-op wound examination",
+      "type": "walk-in",
+      "queueNumber": 1
+    },
+    {
+      "id": "apt-50",
+      "patientId": "pat-1050",
+      "patientName": "Irene Adler",
+      "doctorId": "doc-9",
+      "doctorName": "Dr. Robert Taylor",
+      "dateTime": "2026-07-11T10:00",
+      "status": "accepted",
+      "reason": "Inguinal hernia mesh post-op checkup",
+      "type": "online",
+      "queueNumber": 2
+    },
+    {
+      "id": "apt-51",
+      "patientId": "pat-1051",
+      "patientName": "Jack Sparrow",
+      "doctorId": "doc-9",
+      "doctorName": "Dr. Robert Taylor",
+      "dateTime": "2026-07-12T10:00",
+      "status": "pending",
+      "reason": "Appendectomy post-op drain & diet progression",
+      "type": "walk-in",
+      "queueNumber": 3
+    },
+    {
+      "id": "apt-52",
+      "patientId": "pat-1052",
+      "patientName": "Katherine Johnson",
+      "doctorId": "doc-9",
+      "doctorName": "Dr. Robert Taylor",
+      "dateTime": "2026-07-13T10:00",
+      "status": "completed",
+      "reason": "Total thyroidectomy calcium level check",
+      "type": "online",
+      "queueNumber": 4
+    },
+    {
+      "id": "apt-53",
+      "patientId": "pat-1053",
+      "patientName": "Logan Wolverine",
+      "doctorId": "doc-9",
+      "doctorName": "Dr. Robert Taylor",
+      "dateTime": "2026-07-14T10:00",
+      "status": "accepted",
+      "reason": "Bowel resection surgical site checkup",
+      "type": "walk-in",
+      "queueNumber": 5
+    },
+    {
+      "id": "apt-54",
+      "patientId": "pat-1054",
+      "patientName": "Mary Jane",
+      "doctorId": "doc-9",
+      "doctorName": "Dr. Robert Taylor",
+      "dateTime": "2026-07-15T10:00",
+      "status": "pending",
+      "reason": "Pancreatitis recovery ERCP follow-up",
+      "type": "online",
+      "queueNumber": 6
+    },
+    {
+      "id": "apt-55",
+      "patientId": "pat-1055",
+      "patientName": "James Bond",
+      "doctorId": "doc-10",
+      "doctorName": "Dr. Emily White",
+      "dateTime": "2026-07-10T10:00",
+      "status": "completed",
+      "reason": "Cataract post-op visual acuity check",
+      "type": "online",
+      "queueNumber": 1
+    },
+    {
+      "id": "apt-56",
+      "patientId": "pat-1056",
+      "patientName": "Laura Croft",
+      "doctorId": "doc-10",
+      "doctorName": "Dr. Emily White",
+      "dateTime": "2026-07-11T10:00",
+      "status": "accepted",
+      "reason": "Glaucoma intraocular pressure measurement",
+      "type": "walk-in",
+      "queueNumber": 2
+    },
+    {
+      "id": "apt-57",
+      "patientId": "pat-1057",
+      "patientName": "Michael Scott",
+      "doctorId": "doc-10",
+      "doctorName": "Dr. Emily White",
+      "dateTime": "2026-07-12T10:00",
+      "status": "pending",
+      "reason": "Diabetic retinopathy fundus photography review",
+      "type": "online",
+      "queueNumber": 3
+    },
+    {
+      "id": "apt-58",
+      "patientId": "pat-1058",
+      "patientName": "Nina Dobrev",
+      "doctorId": "doc-10",
+      "doctorName": "Dr. Emily White",
+      "dateTime": "2026-07-13T10:00",
+      "status": "completed",
+      "reason": "Corneal cross-linking topography scan",
+      "type": "walk-in",
+      "queueNumber": 4
+    },
+    {
+      "id": "apt-59",
+      "patientId": "pat-1059",
+      "patientName": "Oscar Isaac",
+      "doctorId": "doc-10",
+      "doctorName": "Dr. Emily White",
+      "dateTime": "2026-07-14T10:00",
+      "status": "accepted",
+      "reason": "Macular degeneration OCT retinal scan",
+      "type": "online",
+      "queueNumber": 5
+    },
+    {
+      "id": "apt-60",
+      "patientId": "pat-1060",
+      "patientName": "Paige Matthews",
+      "doctorId": "doc-10",
+      "doctorName": "Dr. Emily White",
+      "dateTime": "2026-07-15T10:00",
+      "status": "pending",
+      "reason": "Dry eye tear film break-up time check",
+      "type": "walk-in",
+      "queueNumber": 6
+    }
+  ],
+  "prescriptions": [
+    {
+      "id": "rx-1",
+      "appointmentId": "apt-1",
+      "patientId": "pat-1001",
+      "patientName": "John Doe",
+      "doctorId": "doc-1",
+      "doctorName": "Dr. Sarah Jenkins",
+      "date": "2026-07-10",
+      "diagnosis": "Monthly cardiac arterial status review",
+      "medicines": [
+        {
+          "name": "Clinical Standard Formulation",
+          "dosage": "1 Tablet",
+          "frequency": "Daily",
+          "duration": "30 days",
+          "status": "dispensed"
+        }
+      ],
+      "notes": "Follow up in 4 weeks with Dr. Sarah Jenkins."
+    },
+    {
+      "id": "rx-2",
+      "appointmentId": "apt-2",
+      "patientId": "pat-1002",
+      "patientName": "Alice Johnson",
+      "doctorId": "doc-1",
+      "doctorName": "Dr. Sarah Jenkins",
+      "date": "2026-07-11",
+      "diagnosis": "Hypertension screening and high vitals review",
+      "medicines": [
+        {
+          "name": "Clinical Standard Formulation",
+          "dosage": "1 Tablet",
+          "frequency": "Daily",
+          "duration": "30 days",
+          "status": "dispensed"
+        }
+      ],
+      "notes": "Follow up in 4 weeks with Dr. Sarah Jenkins."
+    },
+    {
+      "id": "rx-3",
+      "appointmentId": "apt-3",
+      "patientId": "pat-1003",
+      "patientName": "Marcus Thorne",
+      "doctorId": "doc-1",
+      "doctorName": "Dr. Sarah Jenkins",
+      "date": "2026-07-12",
+      "diagnosis": "Atrial fibrillation Holter monitor review",
+      "medicines": [
+        {
+          "name": "Clinical Standard Formulation",
+          "dosage": "1 Tablet",
+          "frequency": "Daily",
+          "duration": "30 days",
+          "status": "dispensed"
+        }
+      ],
+      "notes": "Follow up in 4 weeks with Dr. Sarah Jenkins."
+    },
+    {
+      "id": "rx-4",
+      "appointmentId": "apt-5",
+      "patientId": "pat-1005",
+      "patientName": "Samuel Wright",
+      "doctorId": "doc-1",
+      "doctorName": "Dr. Sarah Jenkins",
+      "date": "2026-07-14",
+      "diagnosis": "Heart failure medication titration checkup",
+      "medicines": [
+        {
+          "name": "Clinical Standard Formulation",
+          "dosage": "1 Tablet",
+          "frequency": "Daily",
+          "duration": "30 days",
+          "status": "dispensed"
+        }
+      ],
+      "notes": "Follow up in 4 weeks with Dr. Sarah Jenkins."
+    },
+    {
+      "id": "rx-5",
+      "appointmentId": "apt-7",
+      "patientId": "pat-1007",
+      "patientName": "Liam Hemsworth Jr",
+      "doctorId": "doc-2",
+      "doctorName": "Dr. Alex Mercer",
+      "date": "2026-07-10",
+      "diagnosis": "Pediatric asthma inhaler adjustment",
+      "medicines": [
+        {
+          "name": "Clinical Standard Formulation",
+          "dosage": "1 Tablet",
+          "frequency": "Daily",
+          "duration": "30 days",
+          "status": "dispensed"
+        }
+      ],
+      "notes": "Follow up in 4 weeks with Dr. Alex Mercer."
+    },
+    {
+      "id": "rx-6",
+      "appointmentId": "apt-8",
+      "patientId": "pat-1008",
+      "patientName": "Sophia Martinez",
+      "doctorId": "doc-2",
+      "doctorName": "Dr. Alex Mercer",
+      "date": "2026-07-11",
+      "diagnosis": "Eczema flare-up & topical allergy check",
+      "medicines": [
+        {
+          "name": "Clinical Standard Formulation",
+          "dosage": "1 Tablet",
+          "frequency": "Daily",
+          "duration": "30 days",
+          "status": "dispensed"
+        }
+      ],
+      "notes": "Follow up in 4 weeks with Dr. Alex Mercer."
+    },
+    {
+      "id": "rx-7",
+      "appointmentId": "apt-10",
+      "patientId": "pat-1010",
+      "patientName": "Chloe Bennett",
+      "doctorId": "doc-2",
+      "doctorName": "Dr. Alex Mercer",
+      "date": "2026-07-13",
+      "diagnosis": "Recurrent otitis media follow-up",
+      "medicines": [
+        {
+          "name": "Clinical Standard Formulation",
+          "dosage": "1 Tablet",
+          "frequency": "Daily",
+          "duration": "30 days",
+          "status": "dispensed"
+        }
+      ],
+      "notes": "Follow up in 4 weeks with Dr. Alex Mercer."
+    },
+    {
+      "id": "rx-8",
+      "appointmentId": "apt-11",
+      "patientId": "pat-1011",
+      "patientName": "Noah Patel",
+      "doctorId": "doc-2",
+      "doctorName": "Dr. Alex Mercer",
+      "date": "2026-07-14",
+      "diagnosis": "Pediatric wellness & growth milestone check",
+      "medicines": [
+        {
+          "name": "Clinical Standard Formulation",
+          "dosage": "1 Tablet",
+          "frequency": "Daily",
+          "duration": "30 days",
+          "status": "dispensed"
+        }
+      ],
+      "notes": "Follow up in 4 weeks with Dr. Alex Mercer."
+    },
+    {
+      "id": "rx-9",
+      "appointmentId": "apt-13",
+      "patientId": "pat-1013",
+      "patientName": "Victor Hugo",
+      "doctorId": "doc-3",
+      "doctorName": "Dr. Marcus Vance",
+      "date": "2026-07-10",
+      "diagnosis": "Seizure frequency log & EEG review",
+      "medicines": [
+        {
+          "name": "Clinical Standard Formulation",
+          "dosage": "1 Tablet",
+          "frequency": "Daily",
+          "duration": "30 days",
+          "status": "dispensed"
+        }
+      ],
+      "notes": "Follow up in 4 weeks with Dr. Marcus Vance."
+    },
+    {
+      "id": "rx-10",
+      "appointmentId": "apt-14",
+      "patientId": "pat-1014",
+      "patientName": "Diana Prince",
+      "doctorId": "doc-3",
+      "doctorName": "Dr. Marcus Vance",
+      "date": "2026-07-11",
+      "diagnosis": "Chronic migraine prophylaxis check",
+      "medicines": [
+        {
+          "name": "Clinical Standard Formulation",
+          "dosage": "1 Tablet",
+          "frequency": "Daily",
+          "duration": "30 days",
+          "status": "dispensed"
+        }
+      ],
+      "notes": "Follow up in 4 weeks with Dr. Marcus Vance."
+    },
+    {
+      "id": "rx-11",
+      "appointmentId": "apt-16",
+      "patientId": "pat-1016",
+      "patientName": "Clara Oswald",
+      "doctorId": "doc-3",
+      "doctorName": "Dr. Marcus Vance",
+      "date": "2026-07-13",
+      "diagnosis": "Multiple sclerosis MRI brain lesion check",
+      "medicines": [
+        {
+          "name": "Clinical Standard Formulation",
+          "dosage": "1 Tablet",
+          "frequency": "Daily",
+          "duration": "30 days",
+          "status": "dispensed"
+        }
+      ],
+      "notes": "Follow up in 4 weeks with Dr. Marcus Vance."
+    },
+    {
+      "id": "rx-12",
+      "appointmentId": "apt-17",
+      "patientId": "pat-1017",
+      "patientName": "Benjamin Franklin",
+      "doctorId": "doc-3",
+      "doctorName": "Dr. Marcus Vance",
+      "date": "2026-07-14",
+      "diagnosis": "Trigeminal neuralgia pain relief evaluation",
+      "medicines": [
+        {
+          "name": "Clinical Standard Formulation",
+          "dosage": "1 Tablet",
+          "frequency": "Daily",
+          "duration": "30 days",
+          "status": "dispensed"
+        }
+      ],
+      "notes": "Follow up in 4 weeks with Dr. Marcus Vance."
+    },
+    {
+      "id": "rx-13",
+      "appointmentId": "apt-19",
+      "patientId": "pat-1019",
+      "patientName": "Robert Baratheon",
+      "doctorId": "doc-4",
+      "doctorName": "Dr. Elena Rostova",
+      "date": "2026-07-10",
+      "diagnosis": "Bilateral knee osteoarthritis injection review",
+      "medicines": [
+        {
+          "name": "Clinical Standard Formulation",
+          "dosage": "1 Tablet",
+          "frequency": "Daily",
+          "duration": "30 days",
+          "status": "dispensed"
+        }
+      ],
+      "notes": "Follow up in 4 weeks with Dr. Elena Rostova."
+    },
+    {
+      "id": "rx-14",
+      "appointmentId": "apt-20",
+      "patientId": "pat-1020",
+      "patientName": "Samantha Carter",
+      "doctorId": "doc-4",
+      "doctorName": "Dr. Elena Rostova",
+      "date": "2026-07-11",
+      "diagnosis": "ACL reconstruction post-op physical therapy review",
+      "medicines": [
+        {
+          "name": "Clinical Standard Formulation",
+          "dosage": "1 Tablet",
+          "frequency": "Daily",
+          "duration": "30 days",
+          "status": "dispensed"
+        }
+      ],
+      "notes": "Follow up in 4 weeks with Dr. Elena Rostova."
+    },
+    {
+      "id": "rx-15",
+      "appointmentId": "apt-22",
+      "patientId": "pat-1022",
+      "patientName": "Helen Mirren",
+      "doctorId": "doc-4",
+      "doctorName": "Dr. Elena Rostova",
+      "date": "2026-07-13",
+      "diagnosis": "Osteoporosis DEXA scan review",
+      "medicines": [
+        {
+          "name": "Clinical Standard Formulation",
+          "dosage": "1 Tablet",
+          "frequency": "Daily",
+          "duration": "30 days",
+          "status": "dispensed"
+        }
+      ],
+      "notes": "Follow up in 4 weeks with Dr. Elena Rostova."
+    },
+    {
+      "id": "rx-16",
+      "appointmentId": "apt-23",
+      "patientId": "pat-1023",
+      "patientName": "Derek Shepherd",
+      "doctorId": "doc-4",
+      "doctorName": "Dr. Elena Rostova",
+      "date": "2026-07-14",
+      "diagnosis": "Rotator cuff tear MRI consultation",
+      "medicines": [
+        {
+          "name": "Clinical Standard Formulation",
+          "dosage": "1 Tablet",
+          "frequency": "Daily",
+          "duration": "30 days",
+          "status": "dispensed"
+        }
+      ],
+      "notes": "Follow up in 4 weeks with Dr. Elena Rostova."
+    },
+    {
+      "id": "rx-17",
+      "appointmentId": "apt-25",
+      "patientId": "pat-1025",
+      "patientName": "Gabriel Macht",
+      "doctorId": "doc-5",
+      "doctorName": "Dr. Rajesh Kumar",
+      "date": "2026-07-10",
+      "diagnosis": "Psoriasis biologics therapy evaluation",
+      "medicines": [
+        {
+          "name": "Clinical Standard Formulation",
+          "dosage": "1 Tablet",
+          "frequency": "Daily",
+          "duration": "30 days",
+          "status": "dispensed"
+        }
+      ],
+      "notes": "Follow up in 4 weeks with Dr. Rajesh Kumar."
+    },
+    {
+      "id": "rx-18",
+      "appointmentId": "apt-26",
+      "patientId": "pat-1026",
+      "patientName": "Isabela Moner",
+      "doctorId": "doc-5",
+      "doctorName": "Dr. Rajesh Kumar",
+      "date": "2026-07-11",
+      "diagnosis": "Cystic acne isotretinoin checkup",
+      "medicines": [
+        {
+          "name": "Clinical Standard Formulation",
+          "dosage": "1 Tablet",
+          "frequency": "Daily",
+          "duration": "30 days",
+          "status": "dispensed"
+        }
+      ],
+      "notes": "Follow up in 4 weeks with Dr. Rajesh Kumar."
+    },
+    {
+      "id": "rx-19",
+      "appointmentId": "apt-28",
+      "patientId": "pat-1028",
+      "patientName": "Mia Wallace",
+      "doctorId": "doc-5",
+      "doctorName": "Dr. Rajesh Kumar",
+      "date": "2026-07-13",
+      "diagnosis": "Facial basal cell carcinoma post-op clearance",
+      "medicines": [
+        {
+          "name": "Clinical Standard Formulation",
+          "dosage": "1 Tablet",
+          "frequency": "Daily",
+          "duration": "30 days",
+          "status": "dispensed"
+        }
+      ],
+      "notes": "Follow up in 4 weeks with Dr. Rajesh Kumar."
+    },
+    {
+      "id": "rx-20",
+      "appointmentId": "apt-29",
+      "patientId": "pat-1029",
+      "patientName": "Oliver Queen",
+      "doctorId": "doc-5",
+      "doctorName": "Dr. Rajesh Kumar",
+      "date": "2026-07-14",
+      "diagnosis": "Actinic keratosis liquid nitrogen checkup",
+      "medicines": [
+        {
+          "name": "Clinical Standard Formulation",
+          "dosage": "1 Tablet",
+          "frequency": "Daily",
+          "duration": "30 days",
+          "status": "dispensed"
+        }
+      ],
+      "notes": "Follow up in 4 weeks with Dr. Rajesh Kumar."
+    },
+    {
+      "id": "rx-21",
+      "appointmentId": "apt-31",
+      "patientId": "pat-1031",
+      "patientName": "Emma Watson",
+      "doctorId": "doc-6",
+      "doctorName": "Dr. Sophia Chen",
+      "date": "2026-07-10",
+      "diagnosis": "PCOS hormonal profile & pelvic ultrasound",
+      "medicines": [
+        {
+          "name": "Clinical Standard Formulation",
+          "dosage": "1 Tablet",
+          "frequency": "Daily",
+          "duration": "30 days",
+          "status": "dispensed"
+        }
+      ],
+      "notes": "Follow up in 4 weeks with Dr. Sophia Chen."
+    },
+    {
+      "id": "rx-22",
+      "appointmentId": "apt-32",
+      "patientId": "pat-1032",
+      "patientName": "Rachel Green",
+      "doctorId": "doc-6",
+      "doctorName": "Dr. Sophia Chen",
+      "date": "2026-07-11",
+      "diagnosis": "11-week prenatal ultrasound checkup",
+      "medicines": [
+        {
+          "name": "Clinical Standard Formulation",
+          "dosage": "1 Tablet",
+          "frequency": "Daily",
+          "duration": "30 days",
+          "status": "dispensed"
+        }
+      ],
+      "notes": "Follow up in 4 weeks with Dr. Sophia Chen."
+    },
+    {
+      "id": "rx-23",
+      "appointmentId": "apt-34",
+      "patientId": "pat-1034",
+      "patientName": "Amanda Seyfried",
+      "doctorId": "doc-6",
+      "doctorName": "Dr. Sophia Chen",
+      "date": "2026-07-13",
+      "diagnosis": "Gestational diabetes glucose log review",
+      "medicines": [
+        {
+          "name": "Clinical Standard Formulation",
+          "dosage": "1 Tablet",
+          "frequency": "Daily",
+          "duration": "30 days",
+          "status": "dispensed"
+        }
+      ],
+      "notes": "Follow up in 4 weeks with Dr. Sophia Chen."
+    },
+    {
+      "id": "rx-24",
+      "appointmentId": "apt-35",
+      "patientId": "pat-1035",
+      "patientName": "Charlotte York",
+      "doctorId": "doc-6",
+      "doctorName": "Dr. Sophia Chen",
+      "date": "2026-07-14",
+      "diagnosis": "Infertility workup & follicle scan",
+      "medicines": [
+        {
+          "name": "Clinical Standard Formulation",
+          "dosage": "1 Tablet",
+          "frequency": "Daily",
+          "duration": "30 days",
+          "status": "dispensed"
+        }
+      ],
+      "notes": "Follow up in 4 weeks with Dr. Sophia Chen."
+    },
+    {
+      "id": "rx-25",
+      "appointmentId": "apt-37",
+      "patientId": "pat-1037",
+      "patientName": "Walter White",
+      "doctorId": "doc-7",
+      "doctorName": "Dr. David Miller",
+      "date": "2026-07-10",
+      "diagnosis": "Lung adenocarcinoma chemotherapy cycle 3 review",
+      "medicines": [
+        {
+          "name": "Clinical Standard Formulation",
+          "dosage": "1 Tablet",
+          "frequency": "Daily",
+          "duration": "30 days",
+          "status": "dispensed"
+        }
+      ],
+      "notes": "Follow up in 4 weeks with Dr. David Miller."
+    },
+    {
+      "id": "rx-26",
+      "appointmentId": "apt-38",
+      "patientId": "pat-1038",
+      "patientName": "Diane Keaton",
+      "doctorId": "doc-7",
+      "doctorName": "Dr. David Miller",
+      "date": "2026-07-11",
+      "diagnosis": "Breast cancer post-lumpectomy radiation plan",
+      "medicines": [
+        {
+          "name": "Clinical Standard Formulation",
+          "dosage": "1 Tablet",
+          "frequency": "Daily",
+          "duration": "30 days",
+          "status": "dispensed"
+        }
+      ],
+      "notes": "Follow up in 4 weeks with Dr. David Miller."
+    },
+    {
+      "id": "rx-27",
+      "appointmentId": "apt-40",
+      "patientId": "pat-1040",
+      "patientName": "Evelyn Reed",
+      "doctorId": "doc-7",
+      "doctorName": "Dr. David Miller",
+      "date": "2026-07-13",
+      "diagnosis": "Colorectal post-hemicolectomy oncology scan",
+      "medicines": [
+        {
+          "name": "Clinical Standard Formulation",
+          "dosage": "1 Tablet",
+          "frequency": "Daily",
+          "duration": "30 days",
+          "status": "dispensed"
+        }
+      ],
+      "notes": "Follow up in 4 weeks with Dr. David Miller."
+    },
+    {
+      "id": "rx-28",
+      "appointmentId": "apt-41",
+      "patientId": "pat-1041",
+      "patientName": "Frank Underwood",
+      "doctorId": "doc-7",
+      "doctorName": "Dr. David Miller",
+      "date": "2026-07-14",
+      "diagnosis": "Hodgkin lymphoma 6-month remission check",
+      "medicines": [
+        {
+          "name": "Clinical Standard Formulation",
+          "dosage": "1 Tablet",
+          "frequency": "Daily",
+          "duration": "30 days",
+          "status": "dispensed"
+        }
+      ],
+      "notes": "Follow up in 4 weeks with Dr. David Miller."
+    },
+    {
+      "id": "rx-29",
+      "appointmentId": "apt-43",
+      "patientId": "pat-1043",
+      "patientName": "Bruce Wayne",
+      "doctorId": "doc-8",
+      "doctorName": "Dr. Priya Sharma",
+      "date": "2026-07-10",
+      "diagnosis": "PTSD cognitive behavioral therapy check",
+      "medicines": [
+        {
+          "name": "Clinical Standard Formulation",
+          "dosage": "1 Tablet",
+          "frequency": "Daily",
+          "duration": "30 days",
+          "status": "dispensed"
+        }
+      ],
+      "notes": "Follow up in 4 weeks with Dr. Priya Sharma."
+    },
+    {
+      "id": "rx-30",
+      "appointmentId": "apt-44",
+      "patientId": "pat-1044",
+      "patientName": "Natasha Romanoff",
+      "doctorId": "doc-8",
+      "doctorName": "Dr. Priya Sharma",
+      "date": "2026-07-11",
+      "diagnosis": "Generalized anxiety disorder SSRI review",
+      "medicines": [
+        {
+          "name": "Clinical Standard Formulation",
+          "dosage": "1 Tablet",
+          "frequency": "Daily",
+          "duration": "30 days",
+          "status": "dispensed"
+        }
+      ],
+      "notes": "Follow up in 4 weeks with Dr. Priya Sharma."
+    },
+    {
+      "id": "rx-31",
+      "appointmentId": "apt-46",
+      "patientId": "pat-1046",
+      "patientName": "Wanda Maximoff",
+      "doctorId": "doc-8",
+      "doctorName": "Dr. Priya Sharma",
+      "date": "2026-07-13",
+      "diagnosis": "Bipolar II mood stabilizer mood log check",
+      "medicines": [
+        {
+          "name": "Clinical Standard Formulation",
+          "dosage": "1 Tablet",
+          "frequency": "Daily",
+          "duration": "30 days",
+          "status": "dispensed"
+        }
+      ],
+      "notes": "Follow up in 4 weeks with Dr. Priya Sharma."
+    },
+    {
+      "id": "rx-32",
+      "appointmentId": "apt-47",
+      "patientId": "pat-1047",
+      "patientName": "Peter Parker",
+      "doctorId": "doc-8",
+      "doctorName": "Dr. Priya Sharma",
+      "date": "2026-07-14",
+      "diagnosis": "Adult ADHD stimulant medication check",
+      "medicines": [
+        {
+          "name": "Clinical Standard Formulation",
+          "dosage": "1 Tablet",
+          "frequency": "Daily",
+          "duration": "30 days",
+          "status": "dispensed"
+        }
+      ],
+      "notes": "Follow up in 4 weeks with Dr. Priya Sharma."
+    },
+    {
+      "id": "rx-33",
+      "appointmentId": "apt-49",
+      "patientId": "pat-1049",
+      "patientName": "Gregory House",
+      "doctorId": "doc-9",
+      "doctorName": "Dr. Robert Taylor",
+      "date": "2026-07-10",
+      "diagnosis": "Cholecystectomy post-op wound examination",
+      "medicines": [
+        {
+          "name": "Clinical Standard Formulation",
+          "dosage": "1 Tablet",
+          "frequency": "Daily",
+          "duration": "30 days",
+          "status": "dispensed"
+        }
+      ],
+      "notes": "Follow up in 4 weeks with Dr. Robert Taylor."
+    },
+    {
+      "id": "rx-34",
+      "appointmentId": "apt-50",
+      "patientId": "pat-1050",
+      "patientName": "Irene Adler",
+      "doctorId": "doc-9",
+      "doctorName": "Dr. Robert Taylor",
+      "date": "2026-07-11",
+      "diagnosis": "Inguinal hernia mesh post-op checkup",
+      "medicines": [
+        {
+          "name": "Clinical Standard Formulation",
+          "dosage": "1 Tablet",
+          "frequency": "Daily",
+          "duration": "30 days",
+          "status": "dispensed"
+        }
+      ],
+      "notes": "Follow up in 4 weeks with Dr. Robert Taylor."
+    },
+    {
+      "id": "rx-35",
+      "appointmentId": "apt-52",
+      "patientId": "pat-1052",
+      "patientName": "Katherine Johnson",
+      "doctorId": "doc-9",
+      "doctorName": "Dr. Robert Taylor",
+      "date": "2026-07-13",
+      "diagnosis": "Total thyroidectomy calcium level check",
+      "medicines": [
+        {
+          "name": "Clinical Standard Formulation",
+          "dosage": "1 Tablet",
+          "frequency": "Daily",
+          "duration": "30 days",
+          "status": "dispensed"
+        }
+      ],
+      "notes": "Follow up in 4 weeks with Dr. Robert Taylor."
+    },
+    {
+      "id": "rx-36",
+      "appointmentId": "apt-53",
+      "patientId": "pat-1053",
+      "patientName": "Logan Wolverine",
+      "doctorId": "doc-9",
+      "doctorName": "Dr. Robert Taylor",
+      "date": "2026-07-14",
+      "diagnosis": "Bowel resection surgical site checkup",
+      "medicines": [
+        {
+          "name": "Clinical Standard Formulation",
+          "dosage": "1 Tablet",
+          "frequency": "Daily",
+          "duration": "30 days",
+          "status": "dispensed"
+        }
+      ],
+      "notes": "Follow up in 4 weeks with Dr. Robert Taylor."
+    },
+    {
+      "id": "rx-37",
+      "appointmentId": "apt-55",
+      "patientId": "pat-1055",
+      "patientName": "James Bond",
+      "doctorId": "doc-10",
+      "doctorName": "Dr. Emily White",
+      "date": "2026-07-10",
+      "diagnosis": "Cataract post-op visual acuity check",
+      "medicines": [
+        {
+          "name": "Clinical Standard Formulation",
+          "dosage": "1 Tablet",
+          "frequency": "Daily",
+          "duration": "30 days",
+          "status": "dispensed"
+        }
+      ],
+      "notes": "Follow up in 4 weeks with Dr. Emily White."
+    },
+    {
+      "id": "rx-38",
+      "appointmentId": "apt-56",
+      "patientId": "pat-1056",
+      "patientName": "Laura Croft",
+      "doctorId": "doc-10",
+      "doctorName": "Dr. Emily White",
+      "date": "2026-07-11",
+      "diagnosis": "Glaucoma intraocular pressure measurement",
+      "medicines": [
+        {
+          "name": "Clinical Standard Formulation",
+          "dosage": "1 Tablet",
+          "frequency": "Daily",
+          "duration": "30 days",
+          "status": "dispensed"
+        }
+      ],
+      "notes": "Follow up in 4 weeks with Dr. Emily White."
+    },
+    {
+      "id": "rx-39",
+      "appointmentId": "apt-58",
+      "patientId": "pat-1058",
+      "patientName": "Nina Dobrev",
+      "doctorId": "doc-10",
+      "doctorName": "Dr. Emily White",
+      "date": "2026-07-13",
+      "diagnosis": "Corneal cross-linking topography scan",
+      "medicines": [
+        {
+          "name": "Clinical Standard Formulation",
+          "dosage": "1 Tablet",
+          "frequency": "Daily",
+          "duration": "30 days",
+          "status": "dispensed"
+        }
+      ],
+      "notes": "Follow up in 4 weeks with Dr. Emily White."
+    },
+    {
+      "id": "rx-40",
+      "appointmentId": "apt-59",
+      "patientId": "pat-1059",
+      "patientName": "Oscar Isaac",
+      "doctorId": "doc-10",
+      "doctorName": "Dr. Emily White",
+      "date": "2026-07-14",
+      "diagnosis": "Macular degeneration OCT retinal scan",
+      "medicines": [
+        {
+          "name": "Clinical Standard Formulation",
+          "dosage": "1 Tablet",
+          "frequency": "Daily",
+          "duration": "30 days",
+          "status": "dispensed"
+        }
+      ],
+      "notes": "Follow up in 4 weeks with Dr. Emily White."
+    }
+  ],
+  "medicines": [
+    {
+      "id": "med-1",
+      "name": "Amoxicillin 500mg",
+      "genericName": "Amoxicillin Trihydrate",
+      "category": "Antibiotics",
+      "price": 15.5,
+      "stock": 150,
+      "minStockLevel": 25,
+      "expiryDate": "2027-12-01"
+    },
+    {
+      "id": "med-2",
+      "name": "Lisinopril 10mg",
+      "genericName": "Lisinopril",
+      "category": "Antihypertensives",
+      "price": 12,
+      "stock": 8,
+      "minStockLevel": 20,
+      "expiryDate": "2027-08-15"
+    },
+    {
+      "id": "med-3",
+      "name": "Paracetamol 500mg",
+      "genericName": "Acetaminophen",
+      "category": "Analgesics",
+      "price": 5,
+      "stock": 400,
+      "minStockLevel": 50,
+      "expiryDate": "2028-01-20"
+    },
+    {
+      "id": "med-4",
+      "name": "Montelukast 10mg",
+      "genericName": "Montelukast Sodium",
+      "category": "Antiasthmatics",
+      "price": 28,
+      "stock": 95,
+      "minStockLevel": 15,
+      "expiryDate": "2027-10-10"
+    },
+    {
+      "id": "med-5",
+      "name": "Metformin 500mg",
+      "genericName": "Metformin Hydrochloride",
+      "category": "Antidiabetics",
+      "price": 14.5,
+      "stock": 180,
+      "minStockLevel": 30,
+      "expiryDate": "2028-03-05"
+    }
+  ],
+  "labReports": [
+    {
+      "id": "lab-1",
+      "patientId": "pat-1001",
+      "patientName": "John Doe",
+      "testName": "Diagnostic Panel for Doe",
+      "requestedBy": "Dr. Sarah Jenkins",
+      "testDate": "2026-07-10",
+      "status": "completed",
+      "result": "Vitals and diagnostic parameters within target range.",
+      "notes": "Specialty diagnostic requested by Dr. Sarah Jenkins.",
+      "fileUrl": "",
+      "uploadedBy": "Dr. Stephen Higgins"
+    },
+    {
+      "id": "lab-2",
+      "patientId": "pat-1002",
+      "patientName": "Alice Johnson",
+      "testName": "Diagnostic Panel for Johnson",
+      "requestedBy": "Dr. Sarah Jenkins",
+      "testDate": "2026-07-11",
+      "status": "pending",
+      "result": "",
+      "notes": "Specialty diagnostic requested by Dr. Sarah Jenkins.",
+      "fileUrl": "",
+      "uploadedBy": "Dr. Stephen Higgins"
+    },
+    {
+      "id": "lab-3",
+      "patientId": "pat-1003",
+      "patientName": "Marcus Thorne",
+      "testName": "Diagnostic Panel for Thorne",
+      "requestedBy": "Dr. Sarah Jenkins",
+      "testDate": "2026-07-12",
+      "status": "pending",
+      "result": "",
+      "notes": "Specialty diagnostic requested by Dr. Sarah Jenkins.",
+      "fileUrl": "",
+      "uploadedBy": "Dr. Stephen Higgins"
+    },
+    {
+      "id": "lab-4",
+      "patientId": "pat-1005",
+      "patientName": "Samuel Wright",
+      "testName": "Diagnostic Panel for Wright",
+      "requestedBy": "Dr. Sarah Jenkins",
+      "testDate": "2026-07-14",
+      "status": "completed",
+      "result": "Vitals and diagnostic parameters within target range.",
+      "notes": "Specialty diagnostic requested by Dr. Sarah Jenkins.",
+      "fileUrl": "",
+      "uploadedBy": "Dr. Stephen Higgins"
+    },
+    {
+      "id": "lab-5",
+      "patientId": "pat-1007",
+      "patientName": "Liam Hemsworth Jr",
+      "testName": "Diagnostic Panel for Hemsworth",
+      "requestedBy": "Dr. Alex Mercer",
+      "testDate": "2026-07-10",
+      "status": "completed",
+      "result": "Vitals and diagnostic parameters within target range.",
+      "notes": "Specialty diagnostic requested by Dr. Alex Mercer.",
+      "fileUrl": "",
+      "uploadedBy": "Dr. Stephen Higgins"
+    },
+    {
+      "id": "lab-6",
+      "patientId": "pat-1008",
+      "patientName": "Sophia Martinez",
+      "testName": "Diagnostic Panel for Martinez",
+      "requestedBy": "Dr. Alex Mercer",
+      "testDate": "2026-07-11",
+      "status": "pending",
+      "result": "",
+      "notes": "Specialty diagnostic requested by Dr. Alex Mercer.",
+      "fileUrl": "",
+      "uploadedBy": "Dr. Stephen Higgins"
+    },
+    {
+      "id": "lab-7",
+      "patientId": "pat-1010",
+      "patientName": "Chloe Bennett",
+      "testName": "Diagnostic Panel for Bennett",
+      "requestedBy": "Dr. Alex Mercer",
+      "testDate": "2026-07-13",
+      "status": "completed",
+      "result": "Vitals and diagnostic parameters within target range.",
+      "notes": "Specialty diagnostic requested by Dr. Alex Mercer.",
+      "fileUrl": "",
+      "uploadedBy": "Dr. Stephen Higgins"
+    },
+    {
+      "id": "lab-8",
+      "patientId": "pat-1011",
+      "patientName": "Noah Patel",
+      "testName": "Diagnostic Panel for Patel",
+      "requestedBy": "Dr. Alex Mercer",
+      "testDate": "2026-07-14",
+      "status": "pending",
+      "result": "",
+      "notes": "Specialty diagnostic requested by Dr. Alex Mercer.",
+      "fileUrl": "",
+      "uploadedBy": "Dr. Stephen Higgins"
+    },
+    {
+      "id": "lab-9",
+      "patientId": "pat-1013",
+      "patientName": "Victor Hugo",
+      "testName": "Diagnostic Panel for Hugo",
+      "requestedBy": "Dr. Marcus Vance",
+      "testDate": "2026-07-10",
+      "status": "completed",
+      "result": "Vitals and diagnostic parameters within target range.",
+      "notes": "Specialty diagnostic requested by Dr. Marcus Vance.",
+      "fileUrl": "",
+      "uploadedBy": "Dr. Stephen Higgins"
+    },
+    {
+      "id": "lab-10",
+      "patientId": "pat-1014",
+      "patientName": "Diana Prince",
+      "testName": "Diagnostic Panel for Prince",
+      "requestedBy": "Dr. Marcus Vance",
+      "testDate": "2026-07-11",
+      "status": "pending",
+      "result": "",
+      "notes": "Specialty diagnostic requested by Dr. Marcus Vance.",
+      "fileUrl": "",
+      "uploadedBy": "Dr. Stephen Higgins"
+    },
+    {
+      "id": "lab-11",
+      "patientId": "pat-1016",
+      "patientName": "Clara Oswald",
+      "testName": "Diagnostic Panel for Oswald",
+      "requestedBy": "Dr. Marcus Vance",
+      "testDate": "2026-07-13",
+      "status": "completed",
+      "result": "Vitals and diagnostic parameters within target range.",
+      "notes": "Specialty diagnostic requested by Dr. Marcus Vance.",
+      "fileUrl": "",
+      "uploadedBy": "Dr. Stephen Higgins"
+    },
+    {
+      "id": "lab-12",
+      "patientId": "pat-1017",
+      "patientName": "Benjamin Franklin",
+      "testName": "Diagnostic Panel for Franklin",
+      "requestedBy": "Dr. Marcus Vance",
+      "testDate": "2026-07-14",
+      "status": "pending",
+      "result": "",
+      "notes": "Specialty diagnostic requested by Dr. Marcus Vance.",
+      "fileUrl": "",
+      "uploadedBy": "Dr. Stephen Higgins"
+    },
+    {
+      "id": "lab-13",
+      "patientId": "pat-1019",
+      "patientName": "Robert Baratheon",
+      "testName": "Diagnostic Panel for Baratheon",
+      "requestedBy": "Dr. Elena Rostova",
+      "testDate": "2026-07-10",
+      "status": "completed",
+      "result": "Vitals and diagnostic parameters within target range.",
+      "notes": "Specialty diagnostic requested by Dr. Elena Rostova.",
+      "fileUrl": "",
+      "uploadedBy": "Dr. Stephen Higgins"
+    },
+    {
+      "id": "lab-14",
+      "patientId": "pat-1020",
+      "patientName": "Samantha Carter",
+      "testName": "Diagnostic Panel for Carter",
+      "requestedBy": "Dr. Elena Rostova",
+      "testDate": "2026-07-11",
+      "status": "pending",
+      "result": "",
+      "notes": "Specialty diagnostic requested by Dr. Elena Rostova.",
+      "fileUrl": "",
+      "uploadedBy": "Dr. Stephen Higgins"
+    },
+    {
+      "id": "lab-15",
+      "patientId": "pat-1022",
+      "patientName": "Helen Mirren",
+      "testName": "Diagnostic Panel for Mirren",
+      "requestedBy": "Dr. Elena Rostova",
+      "testDate": "2026-07-13",
+      "status": "completed",
+      "result": "Vitals and diagnostic parameters within target range.",
+      "notes": "Specialty diagnostic requested by Dr. Elena Rostova.",
+      "fileUrl": "",
+      "uploadedBy": "Dr. Stephen Higgins"
+    },
+    {
+      "id": "lab-16",
+      "patientId": "pat-1023",
+      "patientName": "Derek Shepherd",
+      "testName": "Diagnostic Panel for Shepherd",
+      "requestedBy": "Dr. Elena Rostova",
+      "testDate": "2026-07-14",
+      "status": "pending",
+      "result": "",
+      "notes": "Specialty diagnostic requested by Dr. Elena Rostova.",
+      "fileUrl": "",
+      "uploadedBy": "Dr. Stephen Higgins"
+    },
+    {
+      "id": "lab-17",
+      "patientId": "pat-1025",
+      "patientName": "Gabriel Macht",
+      "testName": "Diagnostic Panel for Macht",
+      "requestedBy": "Dr. Rajesh Kumar",
+      "testDate": "2026-07-10",
+      "status": "completed",
+      "result": "Vitals and diagnostic parameters within target range.",
+      "notes": "Specialty diagnostic requested by Dr. Rajesh Kumar.",
+      "fileUrl": "",
+      "uploadedBy": "Dr. Stephen Higgins"
+    },
+    {
+      "id": "lab-18",
+      "patientId": "pat-1026",
+      "patientName": "Isabela Moner",
+      "testName": "Diagnostic Panel for Moner",
+      "requestedBy": "Dr. Rajesh Kumar",
+      "testDate": "2026-07-11",
+      "status": "pending",
+      "result": "",
+      "notes": "Specialty diagnostic requested by Dr. Rajesh Kumar.",
+      "fileUrl": "",
+      "uploadedBy": "Dr. Stephen Higgins"
+    },
+    {
+      "id": "lab-19",
+      "patientId": "pat-1028",
+      "patientName": "Mia Wallace",
+      "testName": "Diagnostic Panel for Wallace",
+      "requestedBy": "Dr. Rajesh Kumar",
+      "testDate": "2026-07-13",
+      "status": "completed",
+      "result": "Vitals and diagnostic parameters within target range.",
+      "notes": "Specialty diagnostic requested by Dr. Rajesh Kumar.",
+      "fileUrl": "",
+      "uploadedBy": "Dr. Stephen Higgins"
+    },
+    {
+      "id": "lab-20",
+      "patientId": "pat-1029",
+      "patientName": "Oliver Queen",
+      "testName": "Diagnostic Panel for Queen",
+      "requestedBy": "Dr. Rajesh Kumar",
+      "testDate": "2026-07-14",
+      "status": "pending",
+      "result": "",
+      "notes": "Specialty diagnostic requested by Dr. Rajesh Kumar.",
+      "fileUrl": "",
+      "uploadedBy": "Dr. Stephen Higgins"
+    },
+    {
+      "id": "lab-21",
+      "patientId": "pat-1031",
+      "patientName": "Emma Watson",
+      "testName": "Diagnostic Panel for Watson",
+      "requestedBy": "Dr. Sophia Chen",
+      "testDate": "2026-07-10",
+      "status": "completed",
+      "result": "Vitals and diagnostic parameters within target range.",
+      "notes": "Specialty diagnostic requested by Dr. Sophia Chen.",
+      "fileUrl": "",
+      "uploadedBy": "Dr. Stephen Higgins"
+    },
+    {
+      "id": "lab-22",
+      "patientId": "pat-1032",
+      "patientName": "Rachel Green",
+      "testName": "Diagnostic Panel for Green",
+      "requestedBy": "Dr. Sophia Chen",
+      "testDate": "2026-07-11",
+      "status": "pending",
+      "result": "",
+      "notes": "Specialty diagnostic requested by Dr. Sophia Chen.",
+      "fileUrl": "",
+      "uploadedBy": "Dr. Stephen Higgins"
+    },
+    {
+      "id": "lab-23",
+      "patientId": "pat-1034",
+      "patientName": "Amanda Seyfried",
+      "testName": "Diagnostic Panel for Seyfried",
+      "requestedBy": "Dr. Sophia Chen",
+      "testDate": "2026-07-13",
+      "status": "completed",
+      "result": "Vitals and diagnostic parameters within target range.",
+      "notes": "Specialty diagnostic requested by Dr. Sophia Chen.",
+      "fileUrl": "",
+      "uploadedBy": "Dr. Stephen Higgins"
+    },
+    {
+      "id": "lab-24",
+      "patientId": "pat-1035",
+      "patientName": "Charlotte York",
+      "testName": "Diagnostic Panel for York",
+      "requestedBy": "Dr. Sophia Chen",
+      "testDate": "2026-07-14",
+      "status": "pending",
+      "result": "",
+      "notes": "Specialty diagnostic requested by Dr. Sophia Chen.",
+      "fileUrl": "",
+      "uploadedBy": "Dr. Stephen Higgins"
+    },
+    {
+      "id": "lab-25",
+      "patientId": "pat-1037",
+      "patientName": "Walter White",
+      "testName": "Diagnostic Panel for White",
+      "requestedBy": "Dr. David Miller",
+      "testDate": "2026-07-10",
+      "status": "completed",
+      "result": "Vitals and diagnostic parameters within target range.",
+      "notes": "Specialty diagnostic requested by Dr. David Miller.",
+      "fileUrl": "",
+      "uploadedBy": "Dr. Stephen Higgins"
+    },
+    {
+      "id": "lab-26",
+      "patientId": "pat-1038",
+      "patientName": "Diane Keaton",
+      "testName": "Diagnostic Panel for Keaton",
+      "requestedBy": "Dr. David Miller",
+      "testDate": "2026-07-11",
+      "status": "pending",
+      "result": "",
+      "notes": "Specialty diagnostic requested by Dr. David Miller.",
+      "fileUrl": "",
+      "uploadedBy": "Dr. Stephen Higgins"
+    },
+    {
+      "id": "lab-27",
+      "patientId": "pat-1040",
+      "patientName": "Evelyn Reed",
+      "testName": "Diagnostic Panel for Reed",
+      "requestedBy": "Dr. David Miller",
+      "testDate": "2026-07-13",
+      "status": "completed",
+      "result": "Vitals and diagnostic parameters within target range.",
+      "notes": "Specialty diagnostic requested by Dr. David Miller.",
+      "fileUrl": "",
+      "uploadedBy": "Dr. Stephen Higgins"
+    },
+    {
+      "id": "lab-28",
+      "patientId": "pat-1041",
+      "patientName": "Frank Underwood",
+      "testName": "Diagnostic Panel for Underwood",
+      "requestedBy": "Dr. David Miller",
+      "testDate": "2026-07-14",
+      "status": "pending",
+      "result": "",
+      "notes": "Specialty diagnostic requested by Dr. David Miller.",
+      "fileUrl": "",
+      "uploadedBy": "Dr. Stephen Higgins"
+    },
+    {
+      "id": "lab-29",
+      "patientId": "pat-1043",
+      "patientName": "Bruce Wayne",
+      "testName": "Diagnostic Panel for Wayne",
+      "requestedBy": "Dr. Priya Sharma",
+      "testDate": "2026-07-10",
+      "status": "completed",
+      "result": "Vitals and diagnostic parameters within target range.",
+      "notes": "Specialty diagnostic requested by Dr. Priya Sharma.",
+      "fileUrl": "",
+      "uploadedBy": "Dr. Stephen Higgins"
+    },
+    {
+      "id": "lab-30",
+      "patientId": "pat-1044",
+      "patientName": "Natasha Romanoff",
+      "testName": "Diagnostic Panel for Romanoff",
+      "requestedBy": "Dr. Priya Sharma",
+      "testDate": "2026-07-11",
+      "status": "pending",
+      "result": "",
+      "notes": "Specialty diagnostic requested by Dr. Priya Sharma.",
+      "fileUrl": "",
+      "uploadedBy": "Dr. Stephen Higgins"
+    },
+    {
+      "id": "lab-31",
+      "patientId": "pat-1046",
+      "patientName": "Wanda Maximoff",
+      "testName": "Diagnostic Panel for Maximoff",
+      "requestedBy": "Dr. Priya Sharma",
+      "testDate": "2026-07-13",
+      "status": "completed",
+      "result": "Vitals and diagnostic parameters within target range.",
+      "notes": "Specialty diagnostic requested by Dr. Priya Sharma.",
+      "fileUrl": "",
+      "uploadedBy": "Dr. Stephen Higgins"
+    },
+    {
+      "id": "lab-32",
+      "patientId": "pat-1047",
+      "patientName": "Peter Parker",
+      "testName": "Diagnostic Panel for Parker",
+      "requestedBy": "Dr. Priya Sharma",
+      "testDate": "2026-07-14",
+      "status": "pending",
+      "result": "",
+      "notes": "Specialty diagnostic requested by Dr. Priya Sharma.",
+      "fileUrl": "",
+      "uploadedBy": "Dr. Stephen Higgins"
+    },
+    {
+      "id": "lab-33",
+      "patientId": "pat-1049",
+      "patientName": "Gregory House",
+      "testName": "Diagnostic Panel for House",
+      "requestedBy": "Dr. Robert Taylor",
+      "testDate": "2026-07-10",
+      "status": "completed",
+      "result": "Vitals and diagnostic parameters within target range.",
+      "notes": "Specialty diagnostic requested by Dr. Robert Taylor.",
+      "fileUrl": "",
+      "uploadedBy": "Dr. Stephen Higgins"
+    },
+    {
+      "id": "lab-34",
+      "patientId": "pat-1050",
+      "patientName": "Irene Adler",
+      "testName": "Diagnostic Panel for Adler",
+      "requestedBy": "Dr. Robert Taylor",
+      "testDate": "2026-07-11",
+      "status": "pending",
+      "result": "",
+      "notes": "Specialty diagnostic requested by Dr. Robert Taylor.",
+      "fileUrl": "",
+      "uploadedBy": "Dr. Stephen Higgins"
+    },
+    {
+      "id": "lab-35",
+      "patientId": "pat-1052",
+      "patientName": "Katherine Johnson",
+      "testName": "Diagnostic Panel for Johnson",
+      "requestedBy": "Dr. Robert Taylor",
+      "testDate": "2026-07-13",
+      "status": "completed",
+      "result": "Vitals and diagnostic parameters within target range.",
+      "notes": "Specialty diagnostic requested by Dr. Robert Taylor.",
+      "fileUrl": "",
+      "uploadedBy": "Dr. Stephen Higgins"
+    },
+    {
+      "id": "lab-36",
+      "patientId": "pat-1053",
+      "patientName": "Logan Wolverine",
+      "testName": "Diagnostic Panel for Wolverine",
+      "requestedBy": "Dr. Robert Taylor",
+      "testDate": "2026-07-14",
+      "status": "pending",
+      "result": "",
+      "notes": "Specialty diagnostic requested by Dr. Robert Taylor.",
+      "fileUrl": "",
+      "uploadedBy": "Dr. Stephen Higgins"
+    },
+    {
+      "id": "lab-37",
+      "patientId": "pat-1055",
+      "patientName": "James Bond",
+      "testName": "Diagnostic Panel for Bond",
+      "requestedBy": "Dr. Emily White",
+      "testDate": "2026-07-10",
+      "status": "completed",
+      "result": "Vitals and diagnostic parameters within target range.",
+      "notes": "Specialty diagnostic requested by Dr. Emily White.",
+      "fileUrl": "",
+      "uploadedBy": "Dr. Stephen Higgins"
+    },
+    {
+      "id": "lab-38",
+      "patientId": "pat-1056",
+      "patientName": "Laura Croft",
+      "testName": "Diagnostic Panel for Croft",
+      "requestedBy": "Dr. Emily White",
+      "testDate": "2026-07-11",
+      "status": "pending",
+      "result": "",
+      "notes": "Specialty diagnostic requested by Dr. Emily White.",
+      "fileUrl": "",
+      "uploadedBy": "Dr. Stephen Higgins"
+    },
+    {
+      "id": "lab-39",
+      "patientId": "pat-1058",
+      "patientName": "Nina Dobrev",
+      "testName": "Diagnostic Panel for Dobrev",
+      "requestedBy": "Dr. Emily White",
+      "testDate": "2026-07-13",
+      "status": "completed",
+      "result": "Vitals and diagnostic parameters within target range.",
+      "notes": "Specialty diagnostic requested by Dr. Emily White.",
+      "fileUrl": "",
+      "uploadedBy": "Dr. Stephen Higgins"
+    },
+    {
+      "id": "lab-40",
+      "patientId": "pat-1059",
+      "patientName": "Oscar Isaac",
+      "testName": "Diagnostic Panel for Isaac",
+      "requestedBy": "Dr. Emily White",
+      "testDate": "2026-07-14",
+      "status": "pending",
+      "result": "",
+      "notes": "Specialty diagnostic requested by Dr. Emily White.",
+      "fileUrl": "",
+      "uploadedBy": "Dr. Stephen Higgins"
+    }
+  ],
+  "bills": [
+    {
+      "id": "bill-1",
+      "patientId": "pat-1001",
+      "patientName": "John Doe",
+      "items": [
+        {
+          "description": "Cardiology Consultation (Dr. Jenkins)",
+          "amount": 150
+        },
+        {
+          "description": "Lipid Panel Lab Diagnostic",
+          "amount": 45
+        }
+      ],
+      "totalAmount": 195,
+      "tax": 15,
+      "discount": 10,
+      "status": "paid",
+      "date": "2026-07-10"
+    },
+    {
+      "id": "bill-2",
+      "patientId": "pat-1002",
+      "patientName": "Alice Johnson",
+      "items": [
+        {
+          "description": "Pediatric Clinic Intake Service",
+          "amount": 90
+        }
+      ],
+      "totalAmount": 90,
+      "tax": 7.2,
+      "discount": 0,
+      "status": "paid",
+      "date": "2026-07-11"
+    }
+  ],
+  "payments": [
+    {
+      "id": "pay-1",
+      "billId": "bill-1",
+      "patientId": "pat-1001",
+      "patientName": "John Doe",
+      "amount": 195,
+      "paymentMethod": "card",
+      "transactionId": "TXN-73489125",
+      "status": "success",
+      "date": "2026-07-10"
+    },
+    {
+      "id": "pay-1784887061925",
+      "date": "2026-07-24",
+      "billId": "bill-2",
+      "patientId": "pat-1002",
+      "patientName": "Alice Johnson",
+      "amount": 90,
+      "paymentMethod": "card",
+      "transactionId": "TXN-ONL-11484430",
+      "status": "success"
+    }
+  ],
+  "auditLogs": [
+    {
+      "id": "log-1",
+      "userId": "usr-admin",
+      "userName": "Dr. Elizabeth Vance",
+      "role": "Admin",
+      "action": "System Initialized",
+      "details": "Hospital management ledger launched successfully",
+      "timestamp": "2026-07-11T04:00:00Z"
+    }
+  ],
+  "notifications": [
+    {
+      "id": "not-1",
+      "userId": "usr-patient",
+      "message": "Your Lipid Panel report is ready for download.",
+      "type": "lab_report",
+      "isRead": false,
+      "timestamp": "2026-07-11T04:10:00Z"
+    },
+    {
+      "id": "not-2",
+      "userId": "usr-patient",
+      "message": "Appointment pending review with Dr. Sarah Jenkins.",
+      "type": "appointment",
+      "isRead": false,
+      "timestamp": "2026-07-11T04:20:00Z"
+    },
+    {
+      "id": "not-1784886478717",
+      "userId": "usr-admin",
+      "message": "New message from Dr. Sarah Jenkins: \"hiii\"",
+      "type": "system",
+      "isRead": false,
+      "timestamp": "2026-07-24T09:47:58.717Z"
+    },
+    {
+      "id": "not-1784886478794",
+      "userId": "usr-admin",
+      "message": "New message from Dr. Sarah Jenkins: \"hiii\"",
+      "type": "system",
+      "isRead": false,
+      "timestamp": "2026-07-24T09:47:58.794Z"
+    }
+  ],
+  "messages": [
+    {
+      "id": "msg-1784886478717",
+      "senderId": "usr-doctor-1",
+      "senderName": "Dr. Sarah Jenkins",
+      "receiverId": "usr-admin",
+      "receiverName": "Likhitha N M",
+      "content": "hiii",
+      "timestamp": "2026-07-24T09:47:58.717Z"
+    },
+    {
+      "id": "msg-1784886478793",
+      "senderId": "usr-doctor-1",
+      "senderName": "Dr. Sarah Jenkins",
+      "receiverId": "usr-admin",
+      "receiverName": "Likhitha N M",
+      "content": "hiii",
+      "timestamp": "2026-07-24T09:47:58.793Z"
+    }
+  ]
+}

@@ -1,0 +1,106 @@
+{
+  "entities": {
+    "users": {
+      "title": "User Profile",
+      "description": "User accounts with healthcare roles and details",
+      "properties": {
+        "id": { "type": "string" },
+        "email": { "type": "string" },
+        "name": { "type": "string" },
+        "role": { "type": "string" },
+        "phone": { "type": "string" },
+        "department": { "type": "string" },
+        "specialization": { "type": "string" },
+        "consultationFee": { "type": "number" },
+        "patientId": { "type": "string" },
+        "createdAt": { "type": "string" }
+      },
+      "required": ["email", "name", "role"]
+    },
+    "appointments": {
+      "title": "Appointments & Consultations",
+      "description": "Scheduled or completed patient doctor consultations",
+      "properties": {
+        "id": { "type": "string" },
+        "patientId": { "type": "string" },
+        "patientName": { "type": "string" },
+        "doctorId": { "type": "string" },
+        "doctorName": { "type": "string" },
+        "dateTime": { "type": "string" },
+        "status": { "type": "string" },
+        "reason": { "type": "string" },
+        "type": { "type": "string" },
+        "diagnosis": { "type": "string" }
+      },
+      "required": ["patientId", "doctorId", "status"]
+    },
+    "prescriptions": {
+      "title": "Prescriptions",
+      "description": "Doctor prescribed medications and dosages for patients",
+      "properties": {
+        "id": { "type": "string" },
+        "appointmentId": { "type": "string" },
+        "patientId": { "type": "string" },
+        "patientName": { "type": "string" },
+        "doctorId": { "type": "string" },
+        "doctorName": { "type": "string" },
+        "date": { "type": "string" },
+        "diagnosis": { "type": "string" },
+        "notes": { "type": "string" }
+      },
+      "required": ["patientId", "doctorId", "date"]
+    },
+    "labReports": {
+      "title": "Lab Reports",
+      "description": "Diagnostic lab test results and findings",
+      "properties": {
+        "id": { "type": "string" },
+        "patientId": { "type": "string" },
+        "patientName": { "type": "string" },
+        "testName": { "type": "string" },
+        "requestedBy": { "type": "string" },
+        "testDate": { "type": "string" },
+        "status": { "type": "string" },
+        "result": { "type": "string" },
+        "notes": { "type": "string" }
+      },
+      "required": ["patientId", "testName", "status"]
+    },
+    "medicalHistory": {
+      "title": "Medical History Entries",
+      "description": "Patient chronic conditions, allergies, past surgeries, and vaccinations",
+      "properties": {
+        "id": { "type": "string" },
+        "patientId": { "type": "string" },
+        "patientName": { "type": "string" },
+        "title": { "type": "string" },
+        "category": { "type": "string" },
+        "year": { "type": "string" },
+        "createdAt": { "type": "string" }
+      },
+      "required": ["patientId", "title", "category"]
+    }
+  },
+  "firestore": {
+    "/users/{userId}": {
+      "schema": { "$ref": "#/entities/users" },
+      "description": "Stores user profiles"
+    },
+    "/appointments/{appointmentId}": {
+      "schema": { "$ref": "#/entities/appointments" },
+      "description": "Stores consultations and appointments"
+    },
+    "/prescriptions/{prescriptionId}": {
+      "schema": { "$ref": "#/entities/prescriptions" },
+      "description": "Stores doctor prescriptions"
+    },
+    "/labReports/{reportId}": {
+      "schema": { "$ref": "#/entities/labReports" },
+      "description": "Stores diagnostic lab reports"
+    },
+    "/medicalHistory/{historyId}": {
+      "schema": { "$ref": "#/entities/medicalHistory" },
+      "description": "Stores patient medical history entries"
+    }
+  }
+}

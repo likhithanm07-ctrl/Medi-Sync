@@ -1,0 +1,6 @@
+{
+  "name": "MediSync",
+  "description": "Smart Healthcare Management System with role-based dashboards for Admin, Doctor, Patient, Receptionist, Pharmacist, and Lab Staff.",
+  "requestFramePermissions": ["camera"],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
